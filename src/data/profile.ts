@@ -5,7 +5,7 @@ export const profile = {
     'PMP® | Project Manager & Project Planner | Primavera P6 | Project Controls & Cost Management',
   status: 'Dublin, Ireland · Ireland, EU & Global Delivery',
   domain: 'nwaduhuozoemenam.com',
-  email: 'nwaduhuendurance@gmail.com',
+  email: 'ozoemenamnwaduhu@gmail.com',
   linkedin: 'https://linkedin.com/in/ozoemenam-nwaduhu-2a541123a',
   x: 'https://x.com/GlobalMoveHub',
   github: 'https://github.com/OzzyTe',
