@@ -1,2 +1,23 @@
-# ozoemenam-portfolio
-Interactive FinTech Product Analyst portfolio featuring live financial valuation models and data tools
+# Ozoemenam Endurance Nwaduhu, PMP®
+
+Personal portfolio for [nwaduhuozoemenam.com](https://nwaduhuozoemenam.com).
+
+PMP®-certified project manager, project planner, and project controls specialist based in Dublin, Ireland.
+
+## Stack
+
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+
+## Scripts
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run preview
+```
+
+The controls lab includes a live critical-path Gantt, an earned value calculator, and a risk register with contingency and an S-curve. Those tools are demonstration models, not client engagements.
