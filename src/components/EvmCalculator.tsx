@@ -89,47 +89,45 @@ export function EvmCalculator() {
   ]
 
   return (
-    <div className="rounded-3xl border border-stone bg-card p-5 sm:p-7">
-      <p className="font-mono text-[11px] tracking-[0.18em] text-navy uppercase">
-        Cost control calculator
-      </p>
-      <h3 className="mt-2 font-display text-2xl text-charcoal">
+    <div className="card p-6 sm:p-8">
+      <p className="text-sm font-semibold text-navy">Cost control calculator</p>
+      <h3 className="mt-3 text-2xl font-bold tracking-tight text-charcoal sm:text-3xl">
         Earned Value Management (EVM)
       </h3>
-      <p className="mt-2 max-w-3xl text-sm leading-6 text-slate">
+      <p className="mt-3 max-w-3xl text-base leading-7 text-slate">
         Adjust Budget at Completion (BAC), Planned Value (PV), Earned Value (EV), and Actual
         Cost (AC). Every result is shown with its full name. These figures are a sample
         control model.
       </p>
 
-      <div className="mt-5 flex flex-wrap gap-2">
+      <div className="mt-6 flex flex-wrap gap-2">
         <button
           type="button"
           onClick={() => setInputs(evmPresets.onTrack)}
-          className="rounded-full border border-ok/30 bg-ok/10 px-3 py-1.5 text-sm text-ok"
+          className="rounded-full border border-ok/30 bg-ok/10 px-4 py-2 text-sm font-semibold text-ok"
         >
           On Track
         </button>
         <button
           type="button"
           onClick={() => setInputs(evmPresets.behindOver)}
-          className="rounded-full border border-brick/30 bg-brick/10 px-3 py-1.5 text-sm text-brick-ink"
+          className="rounded-full border border-brick/30 bg-brick/10 px-4 py-2 text-sm font-semibold text-brick-ink"
         >
           Behind Schedule / Over Budget
         </button>
         <button
           type="button"
           onClick={() => setInputs(evmPresets.ahead)}
-          className="rounded-full border border-navy/30 bg-navy/8 px-3 py-1.5 text-sm text-navy"
+          className="rounded-full border border-navy/30 bg-navy/8 px-4 py-2 text-sm font-semibold text-navy"
         >
           Ahead of Schedule
         </button>
       </div>
 
-      <div className="mt-6 grid gap-5 lg:grid-cols-2">
+      <div className="mt-8 grid gap-6 lg:grid-cols-2">
         {fields.map((field) => (
           <label key={field.key} className="block">
-            <span className="flex items-center justify-between gap-3 text-sm text-charcoal">
+            <span className="flex items-center justify-between gap-3 text-sm font-medium text-charcoal">
               {field.label}
               <input
                 type="number"
@@ -137,7 +135,7 @@ export function EvmCalculator() {
                 step={1000}
                 value={inputs[field.key]}
                 onChange={(event) => setField(field.key, Number(event.target.value))}
-                className="w-32 rounded-md border border-stone bg-card px-2 py-1 text-right font-mono text-sm text-charcoal"
+                className="field w-32 text-right"
               />
             </span>
             <input
@@ -153,12 +151,12 @@ export function EvmCalculator() {
         ))}
       </div>
 
-      <div className="mt-6 grid gap-3 md:grid-cols-2">
+      <div className="mt-8 grid gap-4 md:grid-cols-2">
         {outputs.map((item) => (
-          <article key={item.label} className="rounded-2xl border border-stone bg-canvas p-4">
+          <article key={item.label} className="rounded-2xl bg-wash p-5">
             <p className="text-sm text-slate">{item.label}</p>
-            <p className={`mt-1 font-mono text-2xl ${item.className}`}>{item.value}</p>
-            <p className="mt-2 text-xs leading-5 text-slate">{item.formula}</p>
+            <p className={`mt-2 text-2xl font-bold tabular-nums ${item.className}`}>{item.value}</p>
+            <p className="mt-2 text-sm leading-6 text-slate">{item.formula}</p>
           </article>
         ))}
       </div>

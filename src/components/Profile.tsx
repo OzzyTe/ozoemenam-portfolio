@@ -4,19 +4,19 @@ import { Reveal } from './Reveal'
 export function Profile() {
   return (
     <>
-      <section id="profile" className="border-t border-stone">
-        <div className="mx-auto max-w-6xl px-5 py-16">
+      <section id="profile" className="bg-canvas">
+        <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
           <Reveal>
-            <p className="font-mono text-[11px] tracking-[0.2em] text-navy uppercase">Positioning</p>
-            <h2 className="mt-3 font-display text-3xl font-semibold text-charcoal">
+            <p className="text-sm font-semibold tracking-wide text-navy">Positioning</p>
+            <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
               Delivery control with a commercial edge
             </h2>
           </Reveal>
-          <div className="mt-8 grid gap-6 lg:grid-cols-3">
+          <div className="mt-12 grid gap-5 lg:grid-cols-3">
             <Reveal className="h-full">
-              <article className="h-full rounded-2xl border border-stone bg-card p-6">
-                <h3 className="font-display text-lg text-charcoal">Plan and control</h3>
-                <p className="mt-3 text-sm leading-7 text-slate">
+              <article className="card h-full p-7">
+                <h3 className="text-xl font-bold tracking-tight text-charcoal">Plan and control</h3>
+                <p className="mt-4 text-base leading-7 text-slate">
                   I use Primavera P6 Professional for scheduling, baseline management, Critical
                   Path Method, resource loading, and progress tracking. I also apply earned
                   value and risk replan practice from Politecnico di Milano.
@@ -24,18 +24,20 @@ export function Profile() {
               </article>
             </Reveal>
             <Reveal className="h-full" delay={40}>
-              <article className="h-full rounded-2xl border border-stone bg-card p-6">
-                <h3 className="font-display text-lg text-charcoal">Cost and value</h3>
-                <p className="mt-3 text-sm leading-7 text-slate">
+              <article className="card h-full p-7">
+                <h3 className="text-xl font-bold tracking-tight text-charcoal">Cost and value</h3>
+                <p className="mt-4 text-base leading-7 text-slate">
                   My portfolio work covers DCF/LBO valuation, risk-adjusted forecasting, and
                   management reporting.
                 </p>
               </article>
             </Reveal>
             <Reveal className="h-full" delay={80}>
-              <article className="h-full rounded-2xl border border-stone bg-card p-6">
-                <h3 className="font-display text-lg text-charcoal">Commercial delivery</h3>
-                <p className="mt-3 text-sm leading-7 text-slate">
+              <article className="card h-full bg-forest p-7 text-on-forest">
+                <h3 className="text-xl font-bold tracking-tight text-on-forest">
+                  Commercial delivery
+                </h3>
+                <p className="mt-4 text-base leading-7 text-forest-muted">
                   I unlocked $10M+ in revenue, managed a $50M+ portfolio, and delivered a 45%
                   revenue uplift, using AI and data pipelines to support those results.
                 </p>
@@ -45,24 +47,22 @@ export function Profile() {
         </div>
       </section>
 
-      <section id="credentials" className="border-t border-stone bg-card">
-        <div className="mx-auto max-w-6xl px-5 py-16">
+      <section id="credentials" className="bg-wash">
+        <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
           <Reveal>
-            <p className="font-mono text-[11px] tracking-[0.2em] text-navy uppercase">
-              Credentials
-            </p>
-            <h2 className="mt-3 font-display text-3xl font-semibold text-charcoal">
+            <p className="text-sm font-semibold tracking-wide text-navy">Credentials</p>
+            <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
               Certifications and memberships
             </h2>
           </Reveal>
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
             {certifications.map((item, index) => (
               <Reveal key={item.title} className="h-full" delay={(index % 2) * 40}>
-                <article className="h-full rounded-2xl border border-stone bg-canvas p-5">
-                  <h3 className="font-display text-lg text-charcoal">{item.title}</h3>
-                  <p className="mt-1 text-sm text-navy">{item.issuer}</p>
-                  <p className="mt-2 font-mono text-xs leading-5 text-slate">{item.meta}</p>
-                  <p className="mt-3 text-sm leading-6 text-slate">{item.detail}</p>
+                <article className="card h-full p-7">
+                  <h3 className="text-xl font-bold tracking-tight text-charcoal">{item.title}</h3>
+                  <p className="mt-2 text-base font-medium text-navy">{item.issuer}</p>
+                  <p className="mt-3 text-sm leading-6 text-slate">{item.meta}</p>
+                  <p className="mt-4 text-base leading-7 text-slate">{item.detail}</p>
                 </article>
               </Reveal>
             ))}
@@ -70,29 +70,27 @@ export function Profile() {
         </div>
       </section>
 
-      <section id="experience" className="border-t border-stone">
-        <div className="mx-auto max-w-6xl px-5 py-16">
+      <section id="experience" className="bg-canvas">
+        <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
           <Reveal>
-            <p className="font-mono text-[11px] tracking-[0.2em] text-navy uppercase">
-              Experience
-            </p>
-            <h2 className="mt-3 font-display text-3xl font-semibold text-charcoal">
+            <p className="text-sm font-semibold tracking-wide text-navy">Experience</p>
+            <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
               Roles, in reverse chronological order
             </h2>
           </Reveal>
-          <div className="mt-10 space-y-6">
+          <div className="mt-12 space-y-5">
             {experience.map((job) => (
               <Reveal key={`${job.org}-${job.role}`}>
-                <article className="grid gap-4 rounded-2xl border border-stone bg-card p-6 lg:grid-cols-[240px_1fr]">
+                <article className="card grid gap-6 p-7 lg:grid-cols-[260px_1fr]">
                   <div>
-                    <h3 className="font-display text-lg text-charcoal">{job.role}</h3>
-                    <p className="mt-1 text-sm text-navy">{job.org}</p>
-                    <p className="mt-2 font-mono text-xs leading-5 text-slate">{job.meta}</p>
+                    <h3 className="text-xl font-bold tracking-tight text-charcoal">{job.role}</h3>
+                    <p className="mt-2 text-base font-medium text-navy">{job.org}</p>
+                    <p className="mt-3 text-sm leading-6 text-slate">{job.meta}</p>
                   </div>
-                  <ul className="space-y-2 text-sm leading-7 text-slate">
+                  <ul className="space-y-3 text-base leading-7 text-slate">
                     {job.points.map((point) => (
                       <li key={point} className="flex gap-3">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-navy" />
+                        <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
                         <span>{point}</span>
                       </li>
                     ))}
@@ -102,17 +100,19 @@ export function Profile() {
             ))}
           </div>
 
-          <div className="mt-14">
+          <div className="mt-20">
             <Reveal>
-              <h3 className="font-display text-2xl text-charcoal">Key Projects Delivered</h3>
+              <h3 className="display text-3xl text-charcoal sm:text-4xl">Key Projects Delivered</h3>
             </Reveal>
-            <div className="mt-6 grid gap-4 lg:grid-cols-2">
+            <div className="mt-8 grid gap-5 lg:grid-cols-2">
               {keyProjects.map((project, index) => (
                 <Reveal key={project.title} className="h-full" delay={(index % 2) * 40}>
-                  <article className="h-full rounded-2xl border border-stone bg-card p-5">
-                    <p className="font-mono text-xs text-navy">{project.org}</p>
-                    <h4 className="mt-2 font-display text-lg text-charcoal">{project.title}</h4>
-                    <ul className="mt-3 space-y-2 text-sm leading-6 text-slate">
+                  <article className="card h-full p-7">
+                    <p className="text-sm font-semibold text-navy">{project.org}</p>
+                    <h4 className="mt-3 text-xl font-bold tracking-tight text-charcoal">
+                      {project.title}
+                    </h4>
+                    <ul className="mt-4 space-y-3 text-base leading-7 text-slate">
                       {project.points.map((point) => (
                         <li key={point}>{point}</li>
                       ))}
@@ -123,17 +123,17 @@ export function Profile() {
             </div>
           </div>
 
-          <div className="mt-14">
+          <div className="mt-20">
             <Reveal>
-              <h3 className="font-display text-2xl text-charcoal">Education</h3>
+              <h3 className="display text-3xl text-charcoal sm:text-4xl">Education</h3>
             </Reveal>
-            <div className="mt-6 grid gap-4 md:grid-cols-2">
+            <div className="mt-8 grid gap-5 md:grid-cols-2">
               {education.map((item, index) => (
                 <Reveal key={item.school} className="h-full" delay={(index % 2) * 40}>
-                  <article className="h-full rounded-2xl border border-stone bg-card p-5">
-                    <h4 className="font-medium text-charcoal">{item.school}</h4>
-                    <p className="mt-1 text-sm text-navy">{item.credential}</p>
-                    <p className="mt-3 text-sm leading-6 text-slate">{item.detail}</p>
+                  <article className="card h-full p-7">
+                    <h4 className="text-lg font-bold tracking-tight text-charcoal">{item.school}</h4>
+                    <p className="mt-2 text-base font-medium text-navy">{item.credential}</p>
+                    <p className="mt-4 text-base leading-7 text-slate">{item.detail}</p>
                   </article>
                 </Reveal>
               ))}
