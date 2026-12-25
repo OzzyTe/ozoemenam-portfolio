@@ -54,7 +54,7 @@ function DurationField({
         onKeyDown={(event) => {
           if (event.key === 'Enter') commit(draft)
         }}
-        className="w-16 rounded-md border border-stone bg-card px-2 py-1 font-mono text-charcoal"
+        className="field w-16"
       />
     </>
   )
@@ -74,33 +74,29 @@ export function GanttSimulator() {
   }
 
   return (
-    <div className="rounded-3xl border border-stone bg-card p-5 sm:p-7">
+    <div className="card p-6 sm:p-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="font-mono text-[11px] tracking-[0.18em] text-navy uppercase">
-            Primavera P6-style simulator
-          </p>
-          <h3 className="mt-2 font-display text-2xl text-charcoal">
+          <p className="text-sm font-semibold text-navy">Primavera P6-style simulator</p>
+          <h3 className="mt-3 text-2xl font-bold tracking-tight text-charcoal sm:text-3xl">
             Critical path and live Gantt
           </h3>
-          <p className="mt-2 max-w-2xl text-sm leading-6 text-slate">
+          <p className="mt-3 max-w-2xl text-base leading-7 text-slate">
             This is a sample data-centre fit-out with nine Finish-to-Start activities. Change
             any duration and the forward pass, backward pass, float, and critical path
             recalculate immediately. It is a planning model, not a client engagement.
           </p>
         </div>
-        <div className="rounded-2xl border border-navy/20 bg-navy/6 px-4 py-3 text-right">
-          <p className="font-mono text-[11px] tracking-[0.16em] text-navy uppercase">
-            Project completion
-          </p>
-          <p className="font-mono text-2xl text-navy">Day {schedule.projectDuration}</p>
-          <p className="mt-1 font-mono text-xs text-slate">
+        <div className="rounded-2xl bg-forest px-5 py-4 text-right text-on-forest">
+          <p className="text-sm font-semibold text-accent">Project completion</p>
+          <p className="mt-1 text-2xl font-bold tabular-nums">Day {schedule.projectDuration}</p>
+          <p className="mt-1 text-sm text-forest-muted">
             Critical path: {schedule.criticalIds.join(' → ')}
           </p>
         </div>
       </div>
 
-      <div className="mt-6 space-y-3">
+      <div className="mt-8 space-y-3">
         {schedule.activities.map((activity) => (
           <div
             key={activity.id}
@@ -108,16 +104,16 @@ export function GanttSimulator() {
           >
             <div>
               <p className="text-sm text-charcoal">
-                <span className="font-mono text-navy">{activity.id}</span> {activity.name}
+                <span className="font-semibold text-navy">{activity.id}</span> {activity.name}
               </p>
-              <p className="font-mono text-[11px] text-slate">
+              <p className="text-sm text-slate">
                 Pred: {activity.predecessors.join(', ') || '—'} · Float {activity.tf}d
               </p>
             </div>
-            <div className="relative h-8 rounded-md bg-line">
+            <div className="relative h-8 rounded-full bg-line">
               <div
-                className={`absolute top-1 h-6 rounded-sm ${
-                  activity.critical ? 'bg-brick' : 'bg-teal'
+                className={`absolute top-1 h-6 rounded-full ${
+                  activity.critical ? 'bg-brick' : 'bg-accent'
                 }`}
                 style={{
                   left: `${(activity.es / scale) * 100}%`,
@@ -135,15 +131,15 @@ export function GanttSimulator() {
           <article
             key={activity.id}
             className={`rounded-2xl border p-4 ${
-              activity.critical ? 'border-brick/30 bg-brick/6' : 'border-stone bg-card'
+              activity.critical ? 'border-brick/30 bg-brick/8' : 'border-stone bg-wash'
             }`}
           >
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-sm text-charcoal">
-                  <span className="font-mono text-navy">{activity.id}</span> {activity.name}
+                  <span className="font-semibold text-navy">{activity.id}</span> {activity.name}
                 </p>
-                <p className="mt-1 font-mono text-[11px] text-slate">
+                <p className="mt-1 text-sm text-slate">
                   Pred: {activity.predecessors.join(', ') || '—'}
                 </p>
               </div>
@@ -155,30 +151,30 @@ export function GanttSimulator() {
                 onCommit={(_, duration) => updateDuration(activity.id, duration)}
               />
             </div>
-            <dl className="mt-3 grid grid-cols-3 gap-2 font-mono text-[11px] text-slate">
+            <dl className="mt-3 grid grid-cols-3 gap-2 text-sm text-slate">
               <div>
                 <dt>Early Start</dt>
-                <dd className="text-charcoal">{activity.es}</dd>
+                <dd className="font-semibold text-charcoal">{activity.es}</dd>
               </div>
               <div>
                 <dt>Early Finish</dt>
-                <dd className="text-charcoal">{activity.ef}</dd>
+                <dd className="font-semibold text-charcoal">{activity.ef}</dd>
               </div>
               <div>
                 <dt>Total Float</dt>
-                <dd className="text-charcoal">{activity.tf}</dd>
+                <dd className="font-semibold text-charcoal">{activity.tf}</dd>
               </div>
               <div>
                 <dt>Late Start</dt>
-                <dd className="text-charcoal">{activity.ls}</dd>
+                <dd className="font-semibold text-charcoal">{activity.ls}</dd>
               </div>
               <div>
                 <dt>Late Finish</dt>
-                <dd className="text-charcoal">{activity.lf}</dd>
+                <dd className="font-semibold text-charcoal">{activity.lf}</dd>
               </div>
               <div>
                 <dt>Path</dt>
-                <dd className={activity.critical ? 'text-navy' : 'text-charcoal'}>
+                <dd className={activity.critical ? 'font-semibold text-navy' : 'text-charcoal'}>
                   {activity.critical ? 'Critical' : 'Float'}
                 </dd>
               </div>
@@ -187,10 +183,10 @@ export function GanttSimulator() {
         ))}
       </div>
 
-      <div className="mt-6 hidden overflow-x-auto md:block">
+      <div className="mt-8 hidden overflow-x-auto md:block">
         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
           <thead>
-            <tr className="border-b border-stone font-mono text-[11px] tracking-wide text-slate uppercase">
+            <tr className="border-b border-stone text-sm font-semibold text-slate">
               <th className="py-2 pr-3">ID</th>
               <th className="py-2 pr-3">Activity</th>
               <th className="py-2 pr-3">Duration</th>
@@ -206,11 +202,11 @@ export function GanttSimulator() {
             {schedule.activities.map((activity) => (
               <tr
                 key={activity.id}
-                className={`border-b border-line ${activity.critical ? 'bg-brick/6' : ''}`}
+                className={`border-b border-line ${activity.critical ? 'bg-brick/8' : ''}`}
               >
-                <td className="py-2 pr-3 font-mono text-navy">{activity.id}</td>
-                <td className="py-2 pr-3 text-charcoal">{activity.name}</td>
-                <td className="py-2 pr-3">
+                <td className="py-3 pr-3 font-semibold text-navy">{activity.id}</td>
+                <td className="py-3 pr-3 text-charcoal">{activity.name}</td>
+                <td className="py-3 pr-3">
                   <DurationField
                     key={`${resetKey}-${activity.id}`}
                     id={activity.id}
@@ -219,14 +215,14 @@ export function GanttSimulator() {
                     onCommit={updateDuration}
                   />
                 </td>
-                <td className="py-2 pr-3 font-mono text-charcoal">{activity.es}</td>
-                <td className="py-2 pr-3 font-mono text-charcoal">{activity.ef}</td>
-                <td className="py-2 pr-3 font-mono text-charcoal">{activity.ls}</td>
-                <td className="py-2 pr-3 font-mono text-charcoal">{activity.lf}</td>
-                <td className="py-2 pr-3 font-mono text-charcoal">{activity.tf}</td>
-                <td className="py-2">
+                <td className="py-3 pr-3 tabular-nums text-charcoal">{activity.es}</td>
+                <td className="py-3 pr-3 tabular-nums text-charcoal">{activity.ef}</td>
+                <td className="py-3 pr-3 tabular-nums text-charcoal">{activity.ls}</td>
+                <td className="py-3 pr-3 tabular-nums text-charcoal">{activity.lf}</td>
+                <td className="py-3 pr-3 tabular-nums text-charcoal">{activity.tf}</td>
+                <td className="py-3">
                   <span
-                    className={`rounded-full px-2 py-0.5 font-mono text-[11px] ${
+                    className={`rounded-full px-2.5 py-1 text-xs font-semibold ${
                       activity.critical
                         ? 'bg-brick/10 text-brick-ink'
                         : 'bg-line text-charcoal'
@@ -247,7 +243,7 @@ export function GanttSimulator() {
           setActivities(cloneWbs())
           setResetKey((value) => value + 1)
         }}
-        className="mt-5 rounded-full border border-stone px-4 py-2 text-sm text-slate transition hover:border-navy/30 hover:text-charcoal"
+        className="btn btn-secondary mt-6"
       >
         Reset baseline schedule
       </button>

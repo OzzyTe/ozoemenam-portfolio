@@ -15,5 +15,5 @@ export function applyTheme(theme: Theme) {
     // Private browsing can block storage; the page still switches theme.
   }
   const meta = document.querySelector('meta[name="theme-color"]')
-  if (meta) meta.setAttribute('content', theme === 'dark' ? '#111317' : '#FAF9F6')
+  if (meta) meta.setAttribute('content', theme === 'dark' ? '#0E0F0C' : '#FFFFFF')
 }

@@ -74,14 +74,12 @@ export function RiskCurveTracker() {
   }
 
   return (
-    <div className="rounded-3xl border border-stone bg-card p-5 sm:p-7">
-      <p className="font-mono text-[11px] tracking-[0.18em] text-navy uppercase">
-        Risk and progress control
-      </p>
-      <h3 className="mt-2 font-display text-2xl text-charcoal">
+    <div className="card p-6 sm:p-8">
+      <p className="text-sm font-semibold text-navy">Risk and progress control</p>
+      <h3 className="mt-3 text-2xl font-bold tracking-tight text-charcoal sm:text-3xl">
         Risk register, contingency, and S-curve
       </h3>
-      <p className="mt-2 max-w-3xl text-sm leading-6 text-slate">
+      <p className="mt-3 max-w-3xl text-base leading-7 text-slate">
         This is a sample project controls model. Adjust each risk probability and cost impact
         to calculate Expected Monetary Value (EMV), then inspect cumulative Planned Value
         (PV), Earned Value (EV), and Actual Cost (AC). It is not a client register.
@@ -89,8 +87,8 @@ export function RiskCurveTracker() {
 
       <div className="mt-6 space-y-3 md:hidden">
         {result.items.map((risk) => (
-          <article key={risk.id} className="rounded-2xl border border-stone bg-canvas p-4">
-            <p className="font-mono text-xs text-navy">{risk.id}</p>
+          <article key={risk.id} className="rounded-2xl bg-wash p-4">
+            <p className="text-sm font-semibold text-navy">{risk.id}</p>
             <p className="mt-1 text-sm text-charcoal">{risk.name}</p>
             <label className="mt-3 block text-sm text-slate" htmlFor={`${risk.id}-m-probability`}>
               Probability for {risk.id}
@@ -105,7 +103,7 @@ export function RiskCurveTracker() {
                 }
                 className="mt-2 w-full"
               />
-              <span className="mt-1 block font-mono text-charcoal">{risk.probability}%</span>
+              <span className="mt-1 block font-semibold text-charcoal">{risk.probability}%</span>
             </label>
             <label className="mt-3 block text-sm text-slate" htmlFor={`${risk.id}-m-impact`}>
               Cost impact for {risk.id}
@@ -118,11 +116,11 @@ export function RiskCurveTracker() {
                 onChange={(event) =>
                   updateRisk(risk.id, 'costImpact', Number(event.target.value))
                 }
-                className="mt-2 w-full rounded-md border border-stone bg-card px-2 py-1 font-mono text-charcoal"
+                className="field mt-2"
               />
             </label>
             <p className="mt-3 text-sm text-slate">Expected Monetary Value (EMV)</p>
-            <p className="font-mono text-lg text-charcoal">
+            <p className="text-lg font-bold tabular-nums text-charcoal">
               {euro.format(risk.expectedMonetaryValue)}
             </p>
           </article>
@@ -132,7 +130,7 @@ export function RiskCurveTracker() {
       <div className="relative mt-6 hidden overflow-x-auto md:block">
         <table className="w-full min-w-[720px] text-left text-sm">
           <thead>
-            <tr className="border-b border-stone font-mono text-[11px] tracking-wide text-slate uppercase">
+            <tr className="border-b border-stone text-sm font-semibold text-slate">
               <th className="py-2 pr-3">Risk</th>
               <th className="py-2 pr-3">Probability</th>
               <th className="py-2 pr-3">Cost impact</th>
@@ -143,7 +141,7 @@ export function RiskCurveTracker() {
             {result.items.map((risk) => (
               <tr key={risk.id} className="border-b border-line align-top">
                 <td className="py-3 pr-3">
-                  <p className="font-mono text-xs text-navy">{risk.id}</p>
+                  <p className="text-sm font-semibold text-navy">{risk.id}</p>
                   <p className="mt-1 text-charcoal">{risk.name}</p>
                 </td>
                 <td className="py-3 pr-3">
@@ -161,7 +159,7 @@ export function RiskCurveTracker() {
                     }
                     className="w-36"
                   />
-                  <p className="mt-1 font-mono text-charcoal">{risk.probability}%</p>
+                  <p className="mt-1 font-semibold text-charcoal">{risk.probability}%</p>
                 </td>
                 <td className="py-3 pr-3">
                   <label className="sr-only" htmlFor={`${risk.id}-impact`}>
@@ -176,10 +174,10 @@ export function RiskCurveTracker() {
                     onChange={(event) =>
                       updateRisk(risk.id, 'costImpact', Number(event.target.value))
                     }
-                    className="w-32 rounded-md border border-stone bg-card px-2 py-1 font-mono text-charcoal"
+                    className="field w-32"
                   />
                 </td>
-                <td className="py-3 font-mono text-charcoal">
+                <td className="py-3 font-semibold tabular-nums text-charcoal">
                   {euro.format(risk.expectedMonetaryValue)}
                 </td>
               </tr>
@@ -188,26 +186,26 @@ export function RiskCurveTracker() {
         </table>
       </div>
 
-      <div className="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
-        <article className="rounded-2xl border border-stone bg-canvas p-4">
+      <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <article className="rounded-2xl bg-wash p-5">
           <p className="text-sm text-slate">Total Expected Monetary Value (EMV)</p>
-          <p className="mt-1 font-mono text-2xl text-charcoal">
+          <p className="mt-2 text-2xl font-bold tabular-nums text-charcoal">
             {euro.format(result.totalExpectedMonetaryValue)}
           </p>
-          <p className="mt-2 text-xs leading-5 text-slate">
+          <p className="mt-2 text-sm leading-6 text-slate">
             Sum of Probability × Cost impact across the register.
           </p>
         </article>
-        <article className="rounded-2xl border border-stone bg-canvas p-4">
+        <article className="rounded-2xl bg-wash p-5">
           <p className="text-sm text-slate">Contingency reserve</p>
-          <p className="mt-1 font-mono text-2xl text-navy">
+          <p className="mt-2 text-2xl font-bold tabular-nums text-navy">
             {euro.format(result.contingencyReserve)}
           </p>
-          <p className="mt-2 text-xs leading-5 text-slate">
+          <p className="mt-2 text-sm leading-6 text-slate">
             Set equal to Total Expected Monetary Value (EMV) for known risks.
           </p>
         </article>
-        <article className="rounded-2xl border border-stone bg-canvas p-4">
+        <article className="rounded-2xl bg-wash p-5">
           <label className="text-sm text-slate" htmlFor="management-reserve-rate">
             Management reserve rate
           </label>
@@ -221,27 +219,27 @@ export function RiskCurveTracker() {
             onChange={(event) => setManagementReserveRate(Number(event.target.value))}
             className="mt-3 w-full"
           />
-          <p className="mt-1 font-mono text-charcoal">
+          <p className="mt-2 font-semibold text-charcoal">
             {(managementReserveRate * 100).toFixed(0)}% of contingency reserve
           </p>
-          <p className="mt-1 font-mono text-xl text-charcoal">
+          <p className="mt-1 text-xl font-bold tabular-nums text-charcoal">
             {euro.format(result.managementReserve)}
           </p>
         </article>
-        <article className="rounded-2xl border border-stone bg-canvas p-4">
+        <article className="rounded-2xl bg-wash p-5">
           <p className="text-sm text-slate">Total reserve</p>
-          <p className="mt-1 font-mono text-2xl text-teal">
+          <p className="mt-2 text-2xl font-bold tabular-nums text-teal">
             {euro.format(result.totalReserve)}
           </p>
-          <p className="mt-2 text-xs leading-5 text-slate">
+          <p className="mt-2 text-sm leading-6 text-slate">
             Contingency reserve plus management reserve.
           </p>
         </article>
       </div>
 
-      <div className="mt-8">
-        <h4 className="font-display text-xl text-charcoal">Cumulative S-curve</h4>
-        <p className="mt-2 text-sm leading-6 text-slate">
+      <div className="mt-10">
+        <h4 className="text-xl font-bold tracking-tight text-charcoal">Cumulative S-curve</h4>
+        <p className="mt-2 text-base leading-7 text-slate">
           Planned Value (PV), Earned Value (EV), and Actual Cost (AC) are cumulative. Edit a
           month and the curve updates.
         </p>
@@ -291,8 +289,8 @@ export function RiskCurveTracker() {
 
         <div className="mt-4 space-y-3 md:hidden">
           {curve.map((point) => (
-            <article key={point.period} className="rounded-2xl border border-stone bg-canvas p-4">
-              <p className="font-mono text-sm text-navy">{point.period}</p>
+            <article key={point.period} className="rounded-2xl bg-wash p-4">
+              <p className="text-sm font-semibold text-navy">{point.period}</p>
               {(
                 [
                   ['plannedValue', 'Planned Value (PV)'],
@@ -310,7 +308,7 @@ export function RiskCurveTracker() {
                     onChange={(event) =>
                       updateCurve(point.period, field, Number(event.target.value))
                     }
-                    className="mt-1 w-full rounded-md border border-stone bg-card px-2 py-1 font-mono text-charcoal"
+                    className="field mt-1"
                   />
                 </label>
               ))}
@@ -321,7 +319,7 @@ export function RiskCurveTracker() {
         <div className="relative mt-4 hidden overflow-x-auto md:block">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead>
-              <tr className="border-b border-stone font-mono text-[11px] tracking-wide text-slate uppercase">
+              <tr className="border-b border-stone text-sm font-semibold text-slate">
                 <th className="py-2 pr-3">Period</th>
                 <th className="py-2 pr-3">Planned Value (PV)</th>
                 <th className="py-2 pr-3">Earned Value (EV)</th>
@@ -331,7 +329,7 @@ export function RiskCurveTracker() {
             <tbody>
               {curve.map((point) => (
                 <tr key={point.period} className="border-b border-line">
-                  <td className="py-2 pr-3 font-mono text-navy">{point.period}</td>
+                  <td className="py-2 pr-3 font-semibold text-navy">{point.period}</td>
                   {(
                     [
                       ['plannedValue', 'Planned Value (PV)'],
@@ -352,7 +350,7 @@ export function RiskCurveTracker() {
                         onChange={(event) =>
                           updateCurve(point.period, field, Number(event.target.value))
                         }
-                        className="w-32 rounded-md border border-stone bg-card px-2 py-1 font-mono text-charcoal"
+                        className="field w-32"
                       />
                     </td>
                   ))}
@@ -370,7 +368,7 @@ export function RiskCurveTracker() {
           setManagementReserveRate(0.1)
           setCurve(cloneCurve())
         }}
-        className="mt-5 rounded-full border border-stone px-4 py-2 text-sm text-slate transition hover:border-navy/40 hover:text-charcoal"
+        className="btn btn-secondary mt-6"
       >
         Reset risk register and S-curve
       </button>
