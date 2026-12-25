@@ -53,7 +53,9 @@ export function Proof() {
                   <h3 className="mt-3 text-2xl font-bold tracking-tight text-charcoal">
                     {study.title}
                   </h3>
-                  <p className="mt-4 text-base leading-7 text-slate">{study.summary}</p>
+                  <p className="mt-4 text-base leading-7 text-slate">
+                    <BrandText text={study.summary} />
+                  </p>
                   <div className="mt-6 grid grid-cols-2 gap-3">
                     {study.outcomes.map((outcome) => (
                       <div key={outcome.label} className="rounded-2xl bg-wash p-4">
@@ -64,7 +66,9 @@ export function Proof() {
                   </div>
                   <ul className="mt-6 space-y-3 text-base leading-7 text-slate">
                     {study.points.map((point) => (
-                      <li key={point}>{point}</li>
+                      <li key={point}>
+                        <BrandText text={point} />
+                      </li>
                     ))}
                   </ul>
                 </article>
