@@ -65,10 +65,11 @@ export const experience = [
   {
     role: 'Founder & CEO',
     org: 'Global Relocation Guide',
-    meta: 'Self-employed · Remote · Dec 2024 – Present',
+    meta: 'Founder · Remote · Dec 2024 – Present',
     points: [
-      'I am Founder & CEO of an education and visa consultancy and the @GlobalMoveHub global mobility platform.',
-      'I schedule client application timelines end to end, plan budgets, track milestones, and coordinate stakeholders across borders.',
+      'I lead delivery for an education and visa consultancy and the @GlobalMoveHub global mobility platform.',
+      'I schedule client application timelines end to end and track milestones on each engagement.',
+      'I plan budgets and coordinate stakeholders across borders.',
     ],
   },
   {
@@ -76,7 +77,8 @@ export const experience = [
     org: 'MCR Group',
     meta: 'Seasonal · Dublin, Ireland · On-site · Aug 2026 – Dec 2026',
     points: [
-      'I supported on-site operations across active build phases, focusing on site logistics, workflow coordination, and operational management.',
+      'I supported on-site operations across active build phases.',
+      'I coordinated site logistics and workflows so delivery could keep moving.',
     ],
   },
   {
@@ -85,8 +87,9 @@ export const experience = [
     meta: 'Vienna, Austria · Jun 2025 – Jun 2026',
     points: [
       'I tracked operational workflows and managed resources in a fast-paced environment.',
-      'I analysed high-volume transactional data, point-of-sale metrics, and financial workflows to identify operational inefficiencies and mitigate reconciliation breaks.',
-      'I applied accounting controls to inventory tracking and supplier invoicing, and produced structured management reporting and KPI monitoring dashboards.',
+      'I used high-volume transactional data, point-of-sale metrics, and financial workflows to find inefficiencies and reduce reconciliation breaks.',
+      'I applied accounting controls to inventory tracking and supplier invoicing.',
+      'I produced structured management reporting and KPI monitoring dashboards.',
     ],
   },
   {
@@ -94,10 +97,10 @@ export const experience = [
     org: 'Zion Global Limited',
     meta: 'Abuja, Nigeria · Full-time · Remote · May 2023 – May 2026',
     points: [
-      'I delivered 45% revenue uplift within 6 months by executing an AI/ML-informed product roadmap prioritised through rigorous statistical asset tracking and metric analysis.',
-      'I architected advanced data pipelines and SQL-backed automation systems that eliminated operational friction and reduced transactional reconciliation errors by over 40%.',
-      'I led cross-functional squads (engineering, data science, design) to optimise portfolio delivery workflows, improving development efficiency by 33%.',
-      'I applied NLP-powered behavioural metrics to product systems, lifting quantitative NPS scores by 43%, and mentored 8+ product managers.',
+      'I delivered a 45% revenue uplift within 6 months by executing an AI/ML-informed product roadmap, prioritised through statistical asset tracking and metric analysis.',
+      'I built data pipelines and SQL-backed automation that reduced transactional reconciliation errors by over 40%.',
+      'I led engineering, data science, and design squads to improve portfolio delivery workflows, lifting development efficiency by 33%.',
+      'I used NLP-powered behavioural metrics to lift quantitative NPS scores by 43%, and I mentored 8+ product managers.',
     ],
   },
   {
@@ -105,10 +108,10 @@ export const experience = [
     org: 'Bostaneeastern',
     meta: 'Saudi Arabia · Full-time · Remote · May 2022 – Apr 2023',
     points: [
-      'I negotiated strategic AI vendor partnerships and structured algorithmic execution frameworks that unlocked $10M in new revenue lines.',
-      'I conducted advanced financial analysis, DCF/LBO portfolio valuations, and risk-adjusted revenue forecasting across a $50M+ product portfolio.',
-      'I built and deployed Python-based sentiment analysis models for an automated Voice-of-the-Customer programme, raising core product NPS from +32 to +65.',
-      'I integrated automated SQL-backed quantitative models into corporate decision pipelines, improving execution speed by 40%.',
+      'I negotiated strategic AI vendor partnerships and structured execution frameworks that unlocked $10M in new revenue lines.',
+      'I used DCF/LBO valuations and risk-adjusted revenue forecasting to manage cost and value across a $50M+ product portfolio.',
+      'I ran a Voice-of-the-Customer programme, using Python-based sentiment analysis, and raised core product NPS from +32 to +65.',
+      'I put SQL-backed quantitative models into decision pipelines, improving execution speed by 40%.',
     ],
   },
   {
@@ -116,9 +119,9 @@ export const experience = [
     org: 'SynCore EDU LLC',
     meta: 'United States · Full-time · Remote · Oct 2021 – Mar 2022',
     points: [
-      'I built and coached a team of 8+ product managers, embedding data analysis and product optimisation tools into daily workflows.',
-      'I executed a data-informed product roadmap resulting in 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features.',
-      'I designed scalable customer data automation pipelines, boosting platform activity by 35%.',
+      'I built and coached a team of 8+ product managers and put data analysis and product optimisation tools into daily delivery workflows.',
+      'I executed a data-informed product roadmap that produced 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features.',
+      'I designed customer data automation pipelines that lifted platform activity by 35%.',
     ],
   },
 ] as const
@@ -154,7 +157,7 @@ export const keyProjects = [
     title: 'Enterprise Data Pipeline & Operational Controls Rollout',
     org: 'Zion Global Limited',
     points: [
-      'I led cross-functional squads (engineering, data science, design) to architect SQL-backed automation and operational controls.',
+      'I led engineering, data science, and design squads to deliver SQL-backed automation and operational controls.',
       'I reduced transactional reconciliation errors by over 40% and improved development efficiency by 33%.',
       'I lifted quantitative NPS scores by 43% and delivered 45% revenue uplift within 6 months.',
     ],
@@ -165,15 +168,15 @@ export const keyProjects = [
     points: [
       'I governed risk-adjusted forecasting across a $50M+ product portfolio.',
       'I negotiated strategic AI vendor partnerships that unlocked $10M in new revenue lines.',
-      'I deployed Python-based sentiment analysis that raised core product NPS from +32 to +65, and improved execution speed by 40%.',
+      'I raised core product NPS from +32 to +65 and improved execution speed by 40%.',
     ],
   },
   {
     title: 'Delivery Framework Standardisation & Team Scale-Up',
     org: 'SynCore EDU LLC',
     points: [
-      'I built and coached a team of 8+ product managers, embedding data analysis and product optimisation tools into daily workflows.',
-      'I drove 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features.',
+      'I built and coached a team of 8+ product managers and put data analysis and product optimisation tools into daily delivery workflows.',
+      'I delivered 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features.',
       'I designed customer data automation pipelines that lifted platform activity by 35%.',
     ],
   },
@@ -182,7 +185,7 @@ export const keyProjects = [
     org: 'Global Relocation Guide',
     points: [
       'I schedule client application timelines end to end, with budget planning and milestone tracking.',
-      'I coordinate stakeholders across borders on client engagements.',
+      'I coordinate stakeholders across borders so client delivery stays on track.',
     ],
   },
 ] as const
@@ -197,7 +200,7 @@ export const programmeCaseStudy = {
     },
     {
       heading: 'Scope & Schedule Governance',
-      body: 'At Global Relocation Guide, I manage client application timelines end to end, plan budgets, and track milestones. At SynCore EDU LLC, I built and coached a team of 8+ product managers and embedded data analysis and product optimisation tools into daily workflows.',
+      body: 'At Global Relocation Guide, I manage client application timelines end to end, plan budgets, and track milestones. At SynCore EDU LLC, I built and coached a team of 8+ product managers and put data analysis and product optimisation tools into daily delivery workflows.',
     },
     {
       heading: 'Risk & Stakeholder Management',
@@ -205,7 +208,7 @@ export const programmeCaseStudy = {
     },
     {
       heading: 'Outcome',
-      body: 'At SynCore EDU LLC, I executed a data-informed product roadmap that produced 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features. My customer data automation pipelines lifted platform activity by 35%. I still run Global Relocation Guide, where the work is scheduling, budgets, milestones, and stakeholder coordination.',
+      body: 'At SynCore EDU LLC, I executed a data-informed product roadmap that produced 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features. My customer data automation pipelines lifted platform activity by 35%. I still run Global Relocation Guide, where I schedule the work, plan budgets, track milestones, and coordinate stakeholders.',
     },
   ],
   outcomes: [
@@ -222,7 +225,7 @@ export const caseStudies = [
     title: 'Delivering 45% Revenue Uplift at Zion Global Limited',
     org: 'Zion Global Limited · Product Manager & Financial Data Analyst',
     summary:
-      'Over six months I combined an AI/ML-informed roadmap, statistical asset tracking, and cross-functional delivery control.',
+      'Over six months I ran an AI/ML-informed roadmap, used statistical asset tracking to set priorities, and kept cross-functional delivery under control.',
     outcomes: [
       { value: '45%', label: 'Revenue uplift within 6 months' },
       { value: '33%', label: 'Development efficiency improvement' },
@@ -230,7 +233,7 @@ export const caseStudies = [
       { value: '8+', label: 'Product managers mentored' },
     ],
     points: [
-      'I prioritised the roadmap through rigorous statistical asset tracking and metric analysis.',
+      'I prioritised the roadmap through statistical asset tracking and metric analysis.',
       'I built SQL-backed automation that reduced transactional reconciliation errors by over 40%.',
       'I led engineering, data science, and design squads to tighten portfolio delivery workflows.',
     ],
@@ -248,9 +251,9 @@ export const caseStudies = [
       { value: '40%', label: 'Faster execution' },
     ],
     points: [
-      'I negotiated AI vendor partnerships and structured algorithmic execution frameworks.',
+      'I negotiated AI vendor partnerships and structured execution frameworks for delivery.',
       'I ran DCF/LBO valuations and risk-adjusted revenue forecasting across the portfolio.',
-      'I deployed a Voice-of-the-Customer programme and SQL-backed decision models.',
+      'I used a Voice-of-the-Customer programme and SQL-backed decision models to track outcomes and speed up execution.',
     ],
   },
 ] as const

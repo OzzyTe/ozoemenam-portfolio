@@ -121,7 +121,9 @@ export function Profile() {
                     </h4>
                     <ul className="mt-4 space-y-3 text-base leading-7 text-slate">
                       {project.points.map((point) => (
-                        <li key={point}>{point}</li>
+                        <li key={point}>
+                          <BrandText text={point} />
+                        </li>
                       ))}
                     </ul>
                   </article>
