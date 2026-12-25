@@ -4,12 +4,12 @@ import { profile } from '../data/profile'
 import { applyTheme, readTheme, type Theme } from '../lib/theme'
 
 const links = [
-  { href: '#profile', label: 'Profile' },
-  { href: '#credentials', label: 'Credentials' },
-  { href: '#experience', label: 'Experience' },
-  { href: '#controls', label: 'Controls Lab' },
-  { href: '#cases', label: 'Case Studies' },
-  { href: '#contact', label: 'Contact' },
+  { href: '/#profile', label: 'Profile' },
+  { href: '/#credentials', label: 'Credentials' },
+  { href: '/#experience', label: 'Experience' },
+  { href: '/#controls', label: 'Controls Lab' },
+  { href: '/#cases', label: 'Case Studies' },
+  { href: '/#contact', label: 'Contact' },
 ]
 
 function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
@@ -42,7 +42,7 @@ export function Nav() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-canvas/94 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
-        <a href="#top" className="min-w-0">
+        <a href="/" className="min-w-0">
           <p className="text-[15px] font-bold tracking-tight text-charcoal">{profile.shortName}</p>
           <p className="text-sm text-slate">PMP® · Project Manager</p>
         </a>
