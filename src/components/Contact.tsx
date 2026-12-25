@@ -24,7 +24,7 @@ export function Contact({ onOpenCookieSettings }: { onOpenCookieSettings: () => 
             </a>
           </div>
         </Reveal>
-        <div className="mt-12 grid gap-4 md:grid-cols-2">
+        <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           <Reveal className="h-full">
             <a
               href={`mailto:${profile.email}`}
@@ -38,7 +38,7 @@ export function Contact({ onOpenCookieSettings }: { onOpenCookieSettings: () => 
             <a
               href={profile.linkedin}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener"
               className="flex h-full flex-col rounded-3xl border border-white/15 bg-white/5 p-6 transition hover:border-accent"
             >
               <span className="text-sm text-forest-muted">LinkedIn</span>
@@ -47,20 +47,33 @@ export function Contact({ onOpenCookieSettings }: { onOpenCookieSettings: () => 
           </Reveal>
           <Reveal className="h-full">
             <a
-              href={profile.x}
+              href={profile.globalMoveHub}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener"
               className="flex h-full flex-col rounded-3xl border border-white/15 bg-white/5 p-6 transition hover:border-accent"
             >
               <span className="text-sm text-forest-muted">Global Relocation Guide</span>
-              <span className="mt-2 text-lg font-semibold text-on-forest">@GlobalMoveHub</span>
+              <span className="mt-2 text-lg font-semibold text-on-forest underline decoration-accent/70 underline-offset-4">
+                globalmovehub.org
+              </span>
             </a>
           </Reveal>
           <Reveal className="h-full" delay={40}>
             <a
+              href={profile.x}
+              target="_blank"
+              rel="noopener"
+              className="flex h-full flex-col rounded-3xl border border-white/15 bg-white/5 p-6 transition hover:border-accent"
+            >
+              <span className="text-sm text-forest-muted">X</span>
+              <span className="mt-2 text-lg font-semibold text-on-forest">@GlobalMoveHub</span>
+            </a>
+          </Reveal>
+          <Reveal className="h-full">
+            <a
               href={profile.github}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener"
               className="flex h-full flex-col rounded-3xl border border-white/15 bg-white/5 p-6 transition hover:border-accent"
             >
               <span className="text-sm text-forest-muted">GitHub</span>

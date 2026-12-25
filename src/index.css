@@ -254,6 +254,19 @@ textarea {
   background: var(--card);
 }
 
+.brand-link {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, var(--navy) 55%, transparent);
+}
+
+.brand-link:hover {
+  text-decoration-color: var(--navy);
+}
+
 input[type="range"] {
   appearance: none;
   height: 6px;

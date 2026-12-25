@@ -8,6 +8,7 @@ export const profile = {
   email: 'ozoemenamnwaduhu@gmail.com',
   linkedin: 'https://linkedin.com/in/ozoemenam-nwaduhu-2a541123a',
   x: 'https://x.com/GlobalMoveHub',
+  globalMoveHub: 'https://globalmovehub.org',
   github: 'https://github.com/OzzyTe',
 } as const
 
