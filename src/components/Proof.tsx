@@ -1,4 +1,5 @@
 import { caseStudies, programmeCaseStudy, testimonials } from '../data/profile'
+import { BrandText } from './BrandText'
 import { Reveal } from './Reveal'
 
 export function Proof() {
@@ -15,7 +16,9 @@ export function Proof() {
 
           <Reveal className="mt-12">
             <article className="card p-7 sm:p-10">
-              <p className="text-sm font-semibold text-navy">{programmeCaseStudy.org}</p>
+              <p className="text-sm font-semibold text-navy">
+                <BrandText text={programmeCaseStudy.org} />
+              </p>
               <h3 className="display mt-4 text-3xl text-charcoal sm:text-4xl">
                 {programmeCaseStudy.title}
               </h3>
@@ -23,7 +26,9 @@ export function Proof() {
                 {programmeCaseStudy.sections.map((section) => (
                   <section key={section.heading}>
                     <h4 className="text-lg font-bold tracking-tight text-navy">{section.heading}</h4>
-                    <p className="mt-3 text-base leading-7 text-slate">{section.body}</p>
+                    <p className="mt-3 text-base leading-7 text-slate">
+                      <BrandText text={section.body} />
+                    </p>
                   </section>
                 ))}
               </div>
@@ -42,7 +47,9 @@ export function Proof() {
             {caseStudies.map((study, index) => (
               <Reveal key={study.id} className="h-full" delay={index * 40}>
                 <article className="card h-full p-7">
-                  <p className="text-sm font-semibold text-navy">{study.org}</p>
+                  <p className="text-sm font-semibold text-navy">
+                    <BrandText text={study.org} />
+                  </p>
                   <h3 className="mt-3 text-2xl font-bold tracking-tight text-charcoal">
                     {study.title}
                   </h3>

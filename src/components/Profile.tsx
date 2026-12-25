@@ -1,4 +1,5 @@
 import { certifications, education, experience, keyProjects } from '../data/profile'
+import { BrandText } from './BrandText'
 import { Reveal } from './Reveal'
 
 export function Profile() {
@@ -84,14 +85,18 @@ export function Profile() {
                 <article className="card grid gap-6 p-7 lg:grid-cols-[260px_1fr]">
                   <div>
                     <h3 className="text-xl font-bold tracking-tight text-charcoal">{job.role}</h3>
-                    <p className="mt-2 text-base font-medium text-navy">{job.org}</p>
+                    <p className="mt-2 text-base font-medium text-navy">
+                      <BrandText text={job.org} />
+                    </p>
                     <p className="mt-3 text-sm leading-6 text-slate">{job.meta}</p>
                   </div>
                   <ul className="space-y-3 text-base leading-7 text-slate">
                     {job.points.map((point) => (
                       <li key={point} className="flex gap-3">
                         <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                        <span>{point}</span>
+                        <span>
+                          <BrandText text={point} />
+                        </span>
                       </li>
                     ))}
                   </ul>
@@ -108,7 +113,9 @@ export function Profile() {
               {keyProjects.map((project, index) => (
                 <Reveal key={project.title} className="h-full" delay={(index % 2) * 40}>
                   <article className="card h-full p-7">
-                    <p className="text-sm font-semibold text-navy">{project.org}</p>
+                    <p className="text-sm font-semibold text-navy">
+                      <BrandText text={project.org} />
+                    </p>
                     <h4 className="mt-3 text-xl font-bold tracking-tight text-charcoal">
                       {project.title}
                     </h4>
