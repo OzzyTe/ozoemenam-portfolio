@@ -4,7 +4,7 @@ import { Reveal } from './Reveal'
 const cvHref = '/Ozoemenam-Nwaduhu-PMP-CV.pdf'
 const cvName = 'Ozoemenam-Nwaduhu-PMP-CV.pdf'
 
-export function Contact() {
+export function Contact({ onOpenCookieSettings }: { onOpenCookieSettings: () => void }) {
   return (
     <section id="contact" className="bg-forest text-on-forest">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
@@ -75,6 +75,18 @@ export function Contact() {
             {profile.name} · {profile.domain}
           </p>
           <p className="mt-1">Dublin, Ireland</p>
+          <p className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+            <a href="/privacy" className="font-semibold text-on-forest underline underline-offset-2">
+              Cookie & Privacy
+            </a>
+            <button
+              type="button"
+              className="font-semibold text-on-forest underline underline-offset-2"
+              onClick={onOpenCookieSettings}
+            >
+              Cookie settings
+            </button>
+          </p>
         </footer>
       </Reveal>
     </section>

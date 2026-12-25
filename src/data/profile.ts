@@ -2,8 +2,8 @@ export const profile = {
   name: 'Ozoemenam Endurance Nwaduhu, PMP®',
   shortName: 'Ozoemenam Nwaduhu',
   headline:
-    'PMP® | Project Manager & Project Planner | Primavera P6 | Project Controls & Cost Management',
-  status: 'Dublin, Ireland · Ireland, EU & Global Delivery',
+    'Project Manager & Project Planner | Primavera P6 | Project Controls & Cost Management',
+  status: 'Dublin, Ireland · Working across the EU and globally',
   domain: 'nwaduhuozoemenam.com',
   email: 'ozoemenamnwaduhu@gmail.com',
   linkedin: 'https://linkedin.com/in/ozoemenam-nwaduhu-2a541123a',
@@ -12,7 +12,7 @@ export const profile = {
 } as const
 
 export const metrics = [
-  { value: 'AT / AT / AT', label: 'PMP® Exam', detail: 'All 3 domains, 1st attempt' },
+  { value: 'Above Target ×3', label: 'PMP® Exam', detail: 'All 3 domains, 1st attempt' },
   { value: '5+ Years', label: 'Leadership', detail: 'Project, product & delivery' },
   { value: '$10M+', label: 'Revenue Unlocked', detail: 'New commercial lines' },
   { value: '$50M+', label: 'Portfolio Managed', detail: 'Risk-adjusted forecasting' },

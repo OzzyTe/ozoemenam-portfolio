@@ -42,7 +42,15 @@ export function Hero() {
               key={metric.label}
               className={`hero-enter ${index === 0 ? 'hero-enter-3' : index < 3 ? 'hero-enter-4' : 'hero-enter-5'}`}
             >
-              <p className="display text-3xl text-accent sm:text-4xl">{metric.value}</p>
+              <p
+                className={`display leading-none text-accent ${
+                  metric.value.length > 8
+                    ? 'whitespace-nowrap text-[1.35rem] sm:text-[1.5rem] lg:text-[1.55rem]'
+                    : 'text-3xl sm:text-4xl'
+                }`}
+              >
+                {metric.value}
+              </p>
               <p className="mt-3 text-base font-semibold text-on-forest">{metric.label}</p>
               <p className="mt-1 text-sm leading-6 text-forest-muted">{metric.detail}</p>
             </article>
