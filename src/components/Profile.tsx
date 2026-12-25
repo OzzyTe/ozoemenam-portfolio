@@ -33,7 +33,7 @@ export function Profile() {
               </article>
             </Reveal>
             <Reveal className="h-full" delay={80}>
-              <article className="card h-full bg-forest p-7 text-on-forest">
+              <article className="h-full rounded-3xl bg-forest p-7 text-on-forest">
                 <h3 className="text-xl font-bold tracking-tight text-on-forest">
                   Commercial delivery
                 </h3>
