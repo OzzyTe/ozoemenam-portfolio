@@ -2,7 +2,7 @@ export const profile = {
   name: 'Ozoemenam Endurance Nwaduhu, PMP®',
   shortName: 'Ozoemenam Nwaduhu',
   headline:
-    'Project Manager & Project Planner | Primavera P6 | Project Controls & Cost Management',
+    'PMP® | Project Planner & Project Controls | Primavera P6 | Earned Value & Risk Management | Programme Delivery',
   status: 'Dublin, Ireland · Working across the EU and globally',
   domain: 'nwaduhuozoemenam.com',
   email: 'ozoemenamnwaduhu@gmail.com',
@@ -97,10 +97,12 @@ export const experience = [
     org: 'Zion Global Limited',
     meta: 'Abuja, Nigeria · Full-time · Remote · May 2023 – May 2026',
     points: [
-      'I delivered a 45% revenue uplift within 6 months by executing an AI/ML-informed product roadmap, prioritised through statistical asset tracking and metric analysis.',
-      'I built data pipelines and SQL-backed automation that reduced transactional reconciliation errors by over 40%.',
-      'I led engineering, data science, and design squads to improve portfolio delivery workflows, lifting development efficiency by 33%.',
-      'I used NLP-powered behavioural metrics to lift quantitative NPS scores by 43%, and I mentored 8+ product managers.',
+      'I led the planning and delivery of product releases for a financial services business.',
+      'I planned and prioritised a multi-release AI/ML product roadmap, delivering a 45% revenue uplift within six months.',
+      'I led cross-functional delivery squads, tracking milestones and dependencies, and improved delivery efficiency by 33%.',
+      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and financial data.',
+      'I introduced customer behaviour metrics to guide decisions, contributing to a 43-point rise in NPS.',
+      'I mentored 8+ product managers on planning, prioritisation and financial modelling.',
     ],
   },
   {
@@ -119,9 +121,10 @@ export const experience = [
     org: 'SynCore EDU LLC',
     meta: 'United States · Full-time · Remote · Oct 2021 – Mar 2022',
     points: [
-      'I built and coached a team of 8+ product managers and put data analysis and product optimisation tools into daily delivery workflows.',
-      'I executed a data-informed product roadmap that produced 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features.',
-      'I designed customer data automation pipelines that lifted platform activity by 35%.',
+      'I led product delivery and data strategy for an education technology platform.',
+      'I built and coached a team of 8+ product managers, setting delivery cadence, priorities and reporting.',
+      'I planned and delivered a data-informed roadmap that supported 25% annual revenue growth and more than $8M in incremental revenue from new AI features.',
+      'I delivered customer data automation that increased platform activity by 35%.',
     ],
   },
 ] as const
@@ -157,9 +160,9 @@ export const keyProjects = [
     title: 'Enterprise Data Pipeline & Operational Controls Rollout',
     org: 'Zion Global Limited',
     points: [
-      'I led engineering, data science, and design squads to deliver SQL-backed automation and operational controls.',
-      'I reduced transactional reconciliation errors by over 40% and improved development efficiency by 33%.',
-      'I lifted quantitative NPS scores by 43% and delivered 45% revenue uplift within 6 months.',
+      'I planned and prioritised a multi-release AI/ML product roadmap, delivering a 45% revenue uplift within six months.',
+      'I led cross-functional delivery squads, tracking milestones and dependencies, and improved delivery efficiency by 33%.',
+      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and financial data.',
     ],
   },
   {
@@ -175,9 +178,9 @@ export const keyProjects = [
     title: 'Delivery Framework Standardisation & Team Scale-Up',
     org: 'SynCore EDU LLC',
     points: [
-      'I built and coached a team of 8+ product managers and put data analysis and product optimisation tools into daily delivery workflows.',
-      'I delivered 25% annual revenue growth and $8M+ in incremental revenue from AI-enhanced features.',
-      'I designed customer data automation pipelines that lifted platform activity by 35%.',
+      'I built and coached a team of 8+ product managers, setting delivery cadence, priorities and reporting.',
+      'I planned and delivered a data-informed roadmap that supported 25% annual revenue growth and more than $8M in incremental revenue from new AI features.',
+      'I delivered customer data automation that increased platform activity by 35%.',
     ],
   },
   {
@@ -225,7 +228,7 @@ export const caseStudies = [
     title: 'Delivering 45% Revenue Uplift at Zion Global Limited',
     org: 'Zion Global Limited · Product Manager & Financial Data Analyst',
     summary:
-      'Over six months I ran an AI/ML-informed roadmap, used statistical asset tracking to set priorities, and kept cross-functional delivery under control.',
+      'I led the planning and delivery of product releases for a financial services business, including a multi-release AI/ML roadmap that delivered a 45% revenue uplift within six months.',
     outcomes: [
       { value: '45%', label: 'Revenue uplift within 6 months' },
       { value: '33%', label: 'Development efficiency improvement' },
@@ -233,9 +236,9 @@ export const caseStudies = [
       { value: '8+', label: 'Product managers mentored' },
     ],
     points: [
-      'I prioritised the roadmap through statistical asset tracking and metric analysis.',
-      'I built SQL-backed automation that reduced transactional reconciliation errors by over 40%.',
-      'I led engineering, data science, and design squads to tighten portfolio delivery workflows.',
+      'I planned and prioritised a multi-release AI/ML product roadmap, delivering a 45% revenue uplift within six months.',
+      'I led cross-functional delivery squads, tracking milestones and dependencies, and improved delivery efficiency by 33%.',
+      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and financial data.',
     ],
   },
   {
