@@ -136,7 +136,7 @@ export function Profile() {
             <Reveal>
               <h3 className="display text-3xl text-charcoal sm:text-4xl">Education</h3>
             </Reveal>
-            <div className="mt-8 grid gap-5 md:grid-cols-2">
+            <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {education.map((item, index) => (
                 <Reveal key={item.school} className="h-full" delay={(index % 2) * 40}>
                   <article className="card h-full p-7">
