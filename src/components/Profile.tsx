@@ -26,10 +26,10 @@ export function Profile() {
             </Reveal>
             <Reveal className="h-full" delay={40}>
               <article className="card h-full p-7">
-                <h3 className="text-xl font-bold tracking-tight text-charcoal">Cost and value</h3>
+                <h3 className="text-xl font-bold tracking-tight text-charcoal">Cost and risk</h3>
                 <p className="mt-4 text-base leading-7 text-slate">
-                  My portfolio work covers DCF/LBO valuation, risk-adjusted forecasting, and
-                  management reporting.
+                  I track cost and risk across the portfolio and report progress so variances are
+                  visible early.
                 </p>
               </article>
             </Reveal>

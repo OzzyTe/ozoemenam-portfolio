@@ -16,7 +16,7 @@ export const metrics = [
   { value: 'Above Target ×3', label: 'PMP® Exam', detail: 'All 3 domains, 1st attempt' },
   { value: '5+ Years', label: 'Leadership', detail: 'Project, product & delivery' },
   { value: '$10M+', label: 'Revenue Unlocked', detail: 'New commercial lines' },
-  { value: '$50M+', label: 'Portfolio Managed', detail: 'Risk-adjusted forecasting' },
+  { value: '$50M+', label: 'Portfolio Managed', detail: 'Cost and risk control' },
   { value: '45%', label: 'Revenue Uplift', detail: 'Delivered within 6 months' },
 ] as const
 
@@ -86,9 +86,9 @@ export const experience = [
     org: 'Su.N Gastronomie Betriebs GmbH',
     meta: 'Vienna, Austria · Jun 2025 – Jun 2026',
     points: [
-      'I tracked operational workflows and managed resources in a fast-paced environment.',
-      'I used high-volume transactional data, point-of-sale metrics, and financial workflows to find inefficiencies and reduce reconciliation breaks.',
-      'I applied accounting controls to inventory tracking and supplier invoicing.',
+      'I tracked operational workflows and coordinated resources in a fast-paced environment.',
+      'I used operational and point-of-sale records to find process bottlenecks and reduce reconciliation breaks.',
+      'I coordinated inventory tracking and supplier invoicing so those records stayed consistent.',
       'I produced structured management reporting and KPI monitoring dashboards.',
     ],
   },
@@ -100,9 +100,9 @@ export const experience = [
       'I led the planning and delivery of product releases for a financial services business.',
       'I planned and prioritised a multi-release AI/ML product roadmap, delivering a 45% revenue uplift within six months.',
       'I led cross-functional delivery squads, tracking milestones and dependencies, and improved delivery efficiency by 33%.',
-      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and financial data.',
+      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and cost data.',
       'I introduced customer behaviour metrics to guide decisions, contributing to a 43-point rise in NPS.',
-      'I mentored 8+ product managers on planning, prioritisation and financial modelling.',
+      'I mentored 8+ product managers on planning, prioritisation and delivery reporting.',
     ],
   },
   {
@@ -110,10 +110,10 @@ export const experience = [
     org: 'Bostaneeastern',
     meta: 'Saudi Arabia · Full-time · Remote · May 2022 – Apr 2023',
     points: [
-      'I negotiated strategic AI vendor partnerships and structured execution frameworks that unlocked $10M in new revenue lines.',
-      'I used DCF/LBO valuations and risk-adjusted revenue forecasting to manage cost and value across a $50M+ product portfolio.',
-      'I ran a Voice-of-the-Customer programme, using Python-based sentiment analysis, and raised core product NPS from +32 to +65.',
-      'I put SQL-backed quantitative models into decision pipelines, improving execution speed by 40%.',
+      'I coordinated vendor and partner delivery that unlocked $10M in new revenue lines.',
+      'I led portfolio-level planning, cost control and risk control across a $50M+ product portfolio.',
+      'I ran a Voice-of-the-Customer programme that lifted core product NPS from +32 to +65.',
+      'I streamlined decision and reporting workflows, improving execution speed by 40%.',
     ],
   },
   {
@@ -134,7 +134,7 @@ export const education = [
     school: 'University of Hertfordshire',
     credential: 'Master of Science, Data Analytics',
     detail:
-      'Applying data analytics, enterprise databases, and machine learning to project management and financial data analytics',
+      'Applying data analytics, enterprise databases, and machine learning to project planning, controls and reporting',
   },
   {
     school: 'Independent College Dublin',
@@ -151,7 +151,7 @@ export const education = [
   {
     school: 'Federal Polytechnic Oko, Anambra State',
     credential: 'Higher National Diploma (HND), Accounting',
-    detail: 'Grade: 3.20/4.00 · Financial analysis, cost-benefit analysis, and decision-making',
+    detail: 'Grade: 3.20/4.00 · Cost-benefit analysis and decision-making',
   },
 ] as const
 
@@ -162,15 +162,15 @@ export const keyProjects = [
     points: [
       'I planned and prioritised a multi-release AI/ML product roadmap, delivering a 45% revenue uplift within six months.',
       'I led cross-functional delivery squads, tracking milestones and dependencies, and improved delivery efficiency by 33%.',
-      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and financial data.',
+      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and cost data.',
     ],
   },
   {
     title: 'Multi-Workstream AI & Portfolio Transformation Programme',
     org: 'Bostaneeastern',
     points: [
-      'I governed risk-adjusted forecasting across a $50M+ product portfolio.',
-      'I negotiated strategic AI vendor partnerships that unlocked $10M in new revenue lines.',
+      'I led portfolio-level planning, cost control and risk control across a $50M+ product portfolio.',
+      'I coordinated strategic AI vendor partnerships that unlocked $10M in new revenue lines.',
       'I raised core product NPS from +32 to +65 and improved execution speed by 40%.',
     ],
   },
@@ -232,13 +232,13 @@ export const caseStudies = [
     outcomes: [
       { value: '45%', label: 'Revenue uplift within 6 months' },
       { value: '33%', label: 'Development efficiency improvement' },
-      { value: '43%', label: 'Quantitative NPS lift' },
+      { value: '43%', label: 'NPS lift' },
       { value: '8+', label: 'Product managers mentored' },
     ],
     points: [
       'I planned and prioritised a multi-release AI/ML product roadmap, delivering a 45% revenue uplift within six months.',
       'I led cross-functional delivery squads, tracking milestones and dependencies, and improved delivery efficiency by 33%.',
-      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and financial data.',
+      'I built SQL data pipelines and reporting that removed reconciliation breaks and gave leadership reliable progress and cost data.',
     ],
   },
   {
@@ -246,7 +246,7 @@ export const caseStudies = [
     title: 'Unlocking $10M in Revenue at Bostaneeastern',
     org: 'Bostaneeastern · Executive Product Manager & Quantitative Finance Analyst',
     summary:
-      'I managed a $50M+ product portfolio, negotiated AI vendor partnerships that unlocked $10M in new revenue lines, raised core product NPS from +32 to +65, and improved execution speed by 40%.',
+      'I planned and controlled a $50M+ product portfolio, coordinated vendor and partner work that unlocked $10M in new revenue lines, raised core product NPS from +32 to +65, and improved execution speed by 40%.',
     outcomes: [
       { value: '$10M', label: 'New revenue lines unlocked' },
       { value: '$50M+', label: 'Product portfolio managed' },
@@ -254,9 +254,9 @@ export const caseStudies = [
       { value: '40%', label: 'Faster execution' },
     ],
     points: [
-      'I negotiated AI vendor partnerships and structured execution frameworks for delivery.',
-      'I ran DCF/LBO valuations and risk-adjusted revenue forecasting across the portfolio.',
-      'I used a Voice-of-the-Customer programme and SQL-backed decision models to track outcomes and speed up execution.',
+      'I coordinated AI vendor partnerships and kept delivery on track.',
+      'I led portfolio-level planning, cost control and risk control across the portfolio.',
+      'I used a Voice-of-the-Customer programme and clearer reporting workflows to track outcomes and speed up execution.',
     ],
   },
 ] as const
@@ -273,18 +273,6 @@ export const testimonials = [
       "What stood out about Ozoemenam from the very beginning was how seriously he took the craft of product management — not just the processes, but the thinking behind every decision. He asked the right questions, pushed back when something didn't serve the user, and delivered consistently across every workstream he touched. I've worked with a lot of PMs. Very few have his combination of commercial instinct and genuine accountability.",
     name: 'Obiegbu Nick & Co.',
     role: 'HR, Zion Global Limited',
-  },
-  {
-    quote:
-      'Ozoemenam brought a distinctive analytical mindset to our operations at Su.N Gastronomie — particularly in how he approached our financial data workflows and payment systems. He identified inefficiencies in our transactional reconciliation processes and implemented structured analytical frameworks that measurably improved our reporting accuracy. His background in financial technology was evident from day one. A highly motivated professional who delivers results well beyond the scope of his role.',
-    name: 'Nikolas Oskas',
-    role: 'HR, Su.N Gastronomie Betriebs GmbH, Vienna',
-  },
-  {
-    quote:
-      'Ozoemenam demonstrated exceptional expertise in quantitative analysis and portfolio valuation during his tenure at Bostaneeastern. He successfully managed risk-adjusted revenue forecasting across our $50M+ product portfolio and built advanced automation pipelines that substantially improved corporate decision speeds. His rare ability to combine algorithmic execution models with rigorous commercial strategy makes him an invaluable asset to any high-performing product or finance team.',
-    name: 'A. Khan Ghazanfar',
-    role: 'CEO, Bostaneeastern',
   },
 ] as const
 
