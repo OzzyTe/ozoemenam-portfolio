@@ -3,7 +3,7 @@ export const profile = {
   shortName: 'Ozoemenam Nwaduhu',
   headline:
     'PMP® | Project Planner & Project Controls | Primavera P6 | Earned Value & Risk Management | Programme Delivery',
-  status: 'Dublin, Ireland · Open to roles globally',
+  status: 'Dublin, Ireland',
   domain: 'nwaduhuozoemenam.com',
   email: 'ozoemenamnwaduhu@gmail.com',
   linkedin: 'https://linkedin.com/in/ozoemenam-nwaduhu-2a541123a',

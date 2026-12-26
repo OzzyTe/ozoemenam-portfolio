@@ -14,8 +14,8 @@ export function Contact({ onOpenCookieSettings }: { onOpenCookieSettings: () => 
             Based in Dublin, Ireland
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-forest-muted">
-            I am based in Dublin, Ireland. If you have a project management, planning or project
-            controls role in Ireland or internationally, reach out by email or LinkedIn.
+            I am based in Dublin, Ireland. For project planning, project controls or delivery work,
+            reach out by email or LinkedIn.
           </p>
           <div className="mt-9">
             <a href={cvHref} download={cvName} className="btn btn-on-forest">
