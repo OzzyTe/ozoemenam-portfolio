@@ -37,8 +37,8 @@ export function Hero() {
             <BrandText text="I also founded GlobalMoveHub, an education and relocation platform, where I plan and track client application timelines, budgets and deadlines across multiple countries." />
           </p>
           <p>
-            I am interested in Project Planner, Project Controls and Project Manager roles in
-            construction, engineering, pharma and data centre projects in Ireland and internationally.
+            I focus on planning and project controls for construction, engineering, pharma and data
+            centre projects.
           </p>
         </div>
         <div className="hero-enter hero-enter-5 mt-9 flex flex-wrap gap-3">
