@@ -20,10 +20,12 @@ export function Privacy({ onOpenCookieSettings }: { onOpenCookieSettings: () => 
         <section>
           <h2 className="text-xl font-bold tracking-tight text-charcoal">Tracking and analytics</h2>
           <p className="mt-3">
-            I use no tracking unless you accept. If you choose Reject non-essential, the site
-            keeps working with only the local theme and consent storage. Analytics, including
-            Google Analytics, load only after you choose Accept all. If I add analytics later,
-            they will also load only after Accept.
+            The optional analytics on this site is Google Analytics. It loads on every visit.
+            Before you accept, Google Consent Mode keeps analytics cookies off and sends only
+            cookieless measurement pings. If you choose Accept all, I allow analytics cookies
+            and Google Analytics can then remember the visit. If you choose Reject non-essential,
+            measurement stays cookieless. After measurement starts, I record page views plus CV
+            download, contact, and GlobalMoveHub link clicks.
           </p>
         </section>
 
