@@ -38,7 +38,7 @@ export function Hero() {
           </p>
           <p>
             I am interested in Project Planner, Project Controls and Project Manager roles in
-            construction, engineering, pharma and data centre projects across Ireland and Europe.
+            construction, engineering, pharma and data centre projects in Ireland and internationally.
           </p>
         </div>
         <div className="hero-enter hero-enter-5 mt-9 flex flex-wrap gap-3">
