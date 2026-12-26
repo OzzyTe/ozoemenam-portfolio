@@ -131,6 +131,13 @@ export const experience = [
 
 export const education = [
   {
+    school: 'University of Hertfordshire',
+    credential: 'Master of Science, Data Analytics (in progress)',
+    meta: 'Expected September 2027',
+    detail:
+      'Applying data analytics, enterprise databases, and machine learning to project planning, controls and reporting',
+  },
+  {
     school: 'Independent College Dublin',
     credential: 'Bachelor of Arts, Accounting and Finance',
     detail:

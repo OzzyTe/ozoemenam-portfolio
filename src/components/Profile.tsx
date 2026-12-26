@@ -136,12 +136,15 @@ export function Profile() {
             <Reveal>
               <h3 className="display text-3xl text-charcoal sm:text-4xl">Education</h3>
             </Reveal>
-            <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-8 grid gap-5 md:grid-cols-2">
               {education.map((item, index) => (
                 <Reveal key={item.school} className="h-full" delay={(index % 2) * 40}>
                   <article className="card h-full p-7">
                     <h4 className="text-lg font-bold tracking-tight text-charcoal">{item.school}</h4>
                     <p className="mt-2 text-base font-medium text-navy">{item.credential}</p>
+                    {'meta' in item ? (
+                      <p className="mt-2 text-sm font-medium text-slate">{item.meta}</p>
+                    ) : null}
                     <p className="mt-4 text-base leading-7 text-slate">{item.detail}</p>
                   </article>
                 </Reveal>
