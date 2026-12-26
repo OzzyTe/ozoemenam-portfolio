@@ -27,10 +27,20 @@
         ad_storage: 'denied',
         ad_user_data: 'denied',
         ad_personalization: 'denied',
-        analytics_storage: 'denied',
-        wait_for_update: 500
+        analytics_storage: 'denied'
       })
       window.__portfolioConsentDefaulted = true
+      try {
+        if (localStorage.getItem('portfolio-cookie-consent') === 'accepted') {
+          window.gtag('consent', 'update', { analytics_storage: 'granted' })
+        }
+      } catch (error) {}
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W967NNFT55"></script>
+    <script>
+      window.gtag('js', new Date())
+      window.gtag('config', 'G-W967NNFT55')
+      window.__portfolioGaLoaded = true
     </script>
     <meta property="og:title" content="Ozoemenam Nwaduhu" />
     <meta property="og:image" content="/og.jpg" />

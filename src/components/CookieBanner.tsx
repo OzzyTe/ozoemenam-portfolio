@@ -29,8 +29,8 @@ export function CookieBanner({
             Cookies and privacy
           </p>
           <p id="cookie-banner-copy" className="mt-2 text-sm leading-6 text-slate">
-            I store your theme preference on this device. I do not use tracking unless you
-            accept. Google Analytics loads only after you choose Accept all.{' '}
+            I store your theme preference on this device. Google Analytics loads on every visit
+            with cookieless measurement until you choose Accept all.{' '}
             <a href="/privacy" className="font-semibold text-navy underline underline-offset-2">
               Cookie & Privacy
             </a>

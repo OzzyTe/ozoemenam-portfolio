@@ -11,13 +11,6 @@ const CONSENT_DENIED = {
   analytics_storage: 'denied',
 } as const
 
-const CONSENT_GRANTED = {
-  ad_storage: 'granted',
-  ad_user_data: 'granted',
-  ad_personalization: 'granted',
-  analytics_storage: 'granted',
-} as const
-
 declare global {
   interface Window {
     dataLayer?: unknown[]
@@ -39,10 +32,7 @@ function ensureGtag() {
 export function initConsentDefaults() {
   if (typeof window === 'undefined' || window.__portfolioConsentDefaulted) return
   ensureGtag()
-  window.gtag?.('consent', 'default', {
-    ...CONSENT_DENIED,
-    wait_for_update: 500,
-  })
+  window.gtag?.('consent', 'default', CONSENT_DENIED)
   window.__portfolioConsentDefaulted = true
 }
 
@@ -65,7 +55,6 @@ export function writeConsent(choice: ConsentChoice) {
   }
   if (choice === 'accepted') {
     grantAnalyticsConsent()
-    loadAnalytics()
     return
   }
   denyAnalyticsConsent()
@@ -73,7 +62,7 @@ export function writeConsent(choice: ConsentChoice) {
 
 function grantAnalyticsConsent() {
   initConsentDefaults()
-  window.gtag?.('consent', 'update', CONSENT_GRANTED)
+  window.gtag?.('consent', 'update', { analytics_storage: 'granted' })
 }
 
 function denyAnalyticsConsent() {
@@ -83,11 +72,12 @@ function denyAnalyticsConsent() {
 
 export function loadAnalytics() {
   if (typeof window === 'undefined' || window.__portfolioGaLoaded) return
-  if (readConsent() !== 'accepted') return
+  initConsentDefaults()
   window.__portfolioGaLoaded = true
-  grantAnalyticsConsent()
   window.gtag?.('js', new Date())
   window.gtag?.('config', GA_ID)
+
+  if (document.querySelector(`script[src*="googletagmanager.com/gtag/js?id=${GA_ID}"]`)) return
 
   const script = document.createElement('script')
   script.async = true
@@ -97,17 +87,16 @@ export function loadAnalytics() {
 
 export function applyStoredConsent() {
   initConsentDefaults()
-  const choice = readConsent()
-  if (choice === 'accepted') {
+  loadAnalytics()
+  if (readConsent() === 'accepted') {
     grantAnalyticsConsent()
-    loadAnalytics()
     return
   }
   denyAnalyticsConsent()
 }
 
 export function trackEvent(name: string, params?: Record<string, string>) {
-  if (readConsent() !== 'accepted' || !window.__portfolioGaLoaded) return
+  if (!window.__portfolioGaLoaded) return
   window.gtag?.('event', name, params)
 }
 
