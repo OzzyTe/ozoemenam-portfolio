@@ -10,7 +10,7 @@ import { Profile } from './components/Profile'
 import { Proof } from './components/Proof'
 import { Reveal } from './components/Reveal'
 import { RiskCurveTracker } from './components/RiskCurveTracker'
-import { applyStoredConsent, readConsent } from './lib/consent'
+import { applyStoredConsent, readConsent, trackPageClick } from './lib/consent'
 
 function isPrivacyPath(pathname: string) {
   return pathname === '/privacy' || pathname === '/privacy/'
@@ -23,8 +23,13 @@ export default function App() {
   useEffect(() => {
     applyStoredConsent()
     const onPop = () => setPrivacy(isPrivacyPath(window.location.pathname))
+    const onClick = (event: MouseEvent) => trackPageClick(event.target)
     window.addEventListener('popstate', onPop)
-    return () => window.removeEventListener('popstate', onPop)
+    document.addEventListener('click', onClick)
+    return () => {
+      window.removeEventListener('popstate', onPop)
+      document.removeEventListener('click', onClick)
+    }
   }, [])
 
   function openCookieSettings() {

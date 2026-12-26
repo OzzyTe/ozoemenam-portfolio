@@ -21,9 +21,10 @@ export function Privacy({ onOpenCookieSettings }: { onOpenCookieSettings: () => 
           <h2 className="text-xl font-bold tracking-tight text-charcoal">Tracking and analytics</h2>
           <p className="mt-3">
             I use no tracking unless you accept. If you choose Reject non-essential, the site
-            keeps working with only the local theme and consent storage. Analytics, including
-            Google Analytics, load only after you choose Accept all. If I add analytics later,
-            they will also load only after Accept.
+            keeps working with only the local theme and consent storage. The optional analytics
+            on this site is Google Analytics. It loads only after you choose Accept all, and it
+            then records page views plus CV download, contact, and GlobalMoveHub link clicks.
+            If I add other analytics later, they will also load only after Accept.
           </p>
         </section>
 
