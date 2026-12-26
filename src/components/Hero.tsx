@@ -1,4 +1,5 @@
 import { metrics, profile } from '../data/profile'
+import { BrandText } from './BrandText'
 
 const cvHref = '/Ozoemenam-Nwaduhu-PMP-CV.pdf'
 const cvName = 'Ozoemenam-Nwaduhu-PMP-CV.pdf'
@@ -17,11 +18,29 @@ export function Hero() {
           {profile.headline}
         </p>
         <p className="hero-enter hero-enter-3 mt-4 text-base text-slate">{profile.status}</p>
-        <p className="hero-enter hero-enter-4 mt-6 max-w-2xl text-lg leading-8 text-slate">
-          I am a project manager, project planner, and project controls specialist. I work
-          in Primavera P6 scheduling, earned value, and cost control, with more than five
-          years of product leadership, AI and data pipelines, and financial modelling.
-        </p>
+        <div className="hero-enter hero-enter-4 mt-6 max-w-3xl space-y-4 text-lg leading-8 text-slate">
+          <p>I plan and control projects so that the schedule, the cost and the risks stay visible from kickoff to handover.</p>
+          <p>
+            I am a PMP®-certified Project Planner with more than five years of project, product and
+            delivery leadership. My core work is building and maintaining Primavera P6 schedules:
+            logic-driven programmes, resource loading, baselines, weekly progress updates and
+            critical path analysis. I use Earned Value to track cost and schedule performance, and I
+            report variances early, with a recovery plan rather than a surprise.
+          </p>
+          <p>
+            Before moving into planning, I led cross-functional product and delivery teams, managed
+            budgets and roadmaps, and built reporting that leadership used to make decisions. That
+            background shapes how I plan today: I work closely with the people doing the work, keep
+            stakeholders aligned, and make sure the numbers behind every update can be trusted.
+          </p>
+          <p>
+            <BrandText text="I also founded GlobalMoveHub, an education and relocation platform, where I plan and track client application timelines, budgets and deadlines across multiple countries." />
+          </p>
+          <p>
+            I am interested in Project Planner, Project Controls and Project Manager roles in
+            construction, engineering, pharma and data centre projects across Ireland and Europe.
+          </p>
+        </div>
         <div className="hero-enter hero-enter-5 mt-9 flex flex-wrap gap-3">
           <a href="#controls" className="btn btn-primary">
             Open the controls lab

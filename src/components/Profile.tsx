@@ -8,9 +8,9 @@ export function Profile() {
       <section id="profile" className="bg-canvas">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
           <Reveal>
-            <p className="text-sm font-semibold tracking-wide text-navy">Positioning</p>
+            <p className="text-sm font-semibold tracking-wide text-navy">About</p>
             <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
-              Delivery control with a commercial edge
+              Planning and controls from kickoff to handover
             </h2>
           </Reveal>
           <div className="mt-12 grid gap-5 lg:grid-cols-3">
