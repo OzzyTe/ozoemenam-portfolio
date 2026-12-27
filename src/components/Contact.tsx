@@ -1,5 +1,6 @@
 import { profile } from '../data/profile'
 import { Reveal } from './Reveal'
+import { SiteFooter } from './SiteFooter'
 
 const cvHref = '/Ozoemenam-Nwaduhu-PMP-CV.pdf'
 const cvName = 'Ozoemenam-Nwaduhu-PMP-CV.pdf'
@@ -82,24 +83,7 @@ export function Contact({ onOpenCookieSettings }: { onOpenCookieSettings: () => 
         </div>
       </div>
       <Reveal>
-        <footer className="border-t border-white/10 px-5 py-8 text-center text-sm text-forest-muted">
-          <p>
-            {profile.name} · {profile.domain}
-          </p>
-          <p className="mt-1">Dublin, Ireland</p>
-          <p className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
-            <a href="/privacy" className="font-semibold text-on-forest underline underline-offset-2">
-              Cookie & Privacy
-            </a>
-            <button
-              type="button"
-              className="font-semibold text-on-forest underline underline-offset-2"
-              onClick={onOpenCookieSettings}
-            >
-              Cookie settings
-            </button>
-          </p>
-        </footer>
+        <SiteFooter onOpenCookieSettings={onOpenCookieSettings} tone="forest" />
       </Reveal>
     </section>
   )
