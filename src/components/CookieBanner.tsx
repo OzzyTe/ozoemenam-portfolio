@@ -37,17 +37,17 @@ export function CookieBanner({
             ? ` Current choice: ${choice === 'accepted' ? 'Accept all' : 'Reject non-essential'}.`
             : ''}
         </p>
-        <div className="mt-3 grid grid-cols-2 gap-2">
+        <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
           <button
             type="button"
-            className="btn btn-secondary min-h-10 w-full px-2 text-xs sm:min-h-11 sm:px-3 sm:text-sm"
+            className="btn btn-secondary min-h-10 w-full px-3 text-sm sm:min-h-11"
             onClick={() => choose('rejected')}
           >
             Reject non-essential
           </button>
           <button
             type="button"
-            className="btn btn-primary min-h-10 w-full px-2 text-xs sm:min-h-11 sm:px-3 sm:text-sm"
+            className="btn btn-primary min-h-10 w-full px-3 text-sm sm:min-h-11"
             onClick={() => choose('accepted')}
           >
             Accept all
