@@ -2,12 +2,12 @@ import { Reveal } from './Reveal'
 
 const points = [
   {
-    title: 'Logic-driven P6 schedules',
-    body: 'I build Primavera P6 baselines, load resources, track the critical path, and send weekly updates from kickoff to handover.',
+    title: 'Logic-driven P6 and MS Project schedules',
+    body: 'I build Primavera P6 and Microsoft Project baselines, load resources, track the critical path, and send weekly updates from kickoff to handover.',
   },
   {
     title: 'Early variance, never a surprise',
-    body: 'I use Earned Value and cost and risk tracking to flag slips early, then I put a practical recovery plan in front of the people who need it.',
+    body: 'I use Earned Value, Power BI, and Excel S-curves to flag slips early, then I put a practical recovery plan in front of the people who need it.',
   },
   {
     title: 'Close to the work',
