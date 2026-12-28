@@ -14,11 +14,50 @@ OUTPUT = ROOT / "public" / "Ozoemenam-Nwaduhu-PMP-CV.pdf"
 
 PAGE_WIDTH = 595
 PAGE_HEIGHT = 842
-LEFT = 42
-RIGHT = 553
+LEFT = 40
+RIGHT = 555
 CONTENT_WIDTH = RIGHT - LEFT
+BOTTOM = 38
+TOP = 800
 NAVY = (0.086, 0.2, 0.365)
 BODY = (0.22, 0.25, 0.28)
+
+# Page 1 is denser so five roles fit cleanly; page 2 opens up so the remaining
+# role, certifications, and education fill the sheet without looking sparse.
+PAGE_STYLES = {
+    1: {
+        "body_size": 9.15,
+        "body_leading": 12.55,
+        "bullet_size": 9.05,
+        "bullet_leading": 12.7,
+        "role_title_size": 9.35,
+        "role_date_size": 8.0,
+        "role_title_gap": 15.0,
+        "role_after": 11.5,
+        "heading_size": 10.5,
+        "heading_after": 17.5,
+        "section_gap": 9.0,
+        "para_after": 5.4,
+        "cert_after": 4.6,
+        "edu_after": 6.2,
+    },
+    2: {
+        "body_size": 10.7,
+        "body_leading": 18.05,
+        "bullet_size": 10.6,
+        "bullet_leading": 17.85,
+        "role_title_size": 11.2,
+        "role_date_size": 9.1,
+        "role_title_gap": 19.4,
+        "role_after": 20.5,
+        "heading_size": 12.2,
+        "heading_after": 25.5,
+        "section_gap": 20.0,
+        "para_after": 8.0,
+        "cert_after": 14.8,
+        "edu_after": 16.8,
+    },
+}
 
 FONT_CANDIDATES = (
     (
@@ -71,14 +110,25 @@ class CvWriter:
         self.canvas = canvas.Canvas(str(path), pagesize=(PAGE_WIDTH, PAGE_HEIGHT))
         self.canvas.setTitle("Ozoemenam Endurance Nwaduhu, PMP®")
         self.canvas.setAuthor("Ozoemenam Endurance Nwaduhu")
-        self.y = 796
+        self.y = TOP
+        self.page_count = 1
+
+    def style(self) -> dict[str, float]:
+        return PAGE_STYLES[self.page_count]
 
     def new_page(self) -> None:
         self.canvas.showPage()
-        self.y = 796
+        self.y = TOP
+        self.page_count += 1
+        if self.page_count not in PAGE_STYLES:
+            raise SystemExit(f"CV must stay on 2 pages, got {self.page_count}.")
 
     def ensure_space(self, needed: float) -> None:
-        if self.y - needed < 42:
+        if self.y - needed < BOTTOM:
+            self.new_page()
+
+    def keep_together(self, needed: float) -> None:
+        if self.y - needed < BOTTOM:
             self.new_page()
 
     def draw_wrapped(
@@ -101,43 +151,65 @@ class CvWriter:
             self.y -= leading
 
     def heading(self, text: str) -> None:
-        self.ensure_space(28)
-        if self.y < 730:
-            self.y -= 6
+        style = self.style()
+        self.ensure_space(style["heading_after"] + 18)
+        style = self.style()
+        if self.y < TOP - 24:
+            self.y -= style["section_gap"]
         self.canvas.setFillColorRGB(*NAVY)
-        self.canvas.setFont(self.bold, 10)
+        self.canvas.setFont(self.bold, style["heading_size"])
         self.canvas.drawString(LEFT, self.y, text)
-        self.y -= 15
+        self.y -= style["heading_after"]
 
     def paragraph(self, text: str) -> None:
+        style = self.style()
         self.draw_wrapped(
             text,
             font=self.regular,
-            size=8.5,
+            size=style["body_size"],
             color=BODY,
-            leading=11.3,
+            leading=style["body_leading"],
         )
-        self.y -= 3
+        self.y -= style["para_after"]
+
+    def job_height(self, title: str, dates: str, bullets: list[str]) -> float:
+        style = self.style()
+        height = style["role_title_gap"]
+        title_width = pdfmetrics.stringWidth(title, self.bold, style["role_title_size"])
+        date_width = pdfmetrics.stringWidth(dates, self.regular, style["role_date_size"])
+        if title_width + date_width + 14 > CONTENT_WIDTH:
+            height += style["role_title_gap"]
+        for bullet in bullets:
+            lines = wrap_text(bullet, self.regular, style["bullet_size"], CONTENT_WIDTH - 14)
+            height += style["bullet_leading"] * len(lines)
+        height += style["role_after"]
+        return height
 
     def job(self, title: str, dates: str, bullets: list[str]) -> None:
-        self.ensure_space(36)
+        self.keep_together(self.job_height(title, dates, bullets))
+        style = self.style()
+        title_width = pdfmetrics.stringWidth(title, self.bold, style["role_title_size"])
+        date_width = pdfmetrics.stringWidth(dates, self.regular, style["role_date_size"])
         self.canvas.setFillColorRGB(*NAVY)
-        self.canvas.setFont(self.bold, 9)
+        self.canvas.setFont(self.bold, style["role_title_size"])
         self.canvas.drawString(LEFT, self.y, title)
         self.canvas.setFillColorRGB(*BODY)
-        self.canvas.setFont(self.regular, 7.5)
+        self.canvas.setFont(self.regular, style["role_date_size"])
+        if title_width + date_width + 14 > CONTENT_WIDTH:
+            self.y -= style["role_title_gap"]
         self.canvas.drawRightString(RIGHT, self.y, dates)
-        self.y -= 13
+        self.y -= style["role_title_gap"]
         for bullet in bullets:
-            lines = wrap_text(bullet, self.regular, 8.3, CONTENT_WIDTH - 12)
+            lines = wrap_text(bullet, self.regular, style["bullet_size"], CONTENT_WIDTH - 14)
             for index, line in enumerate(lines):
-                self.ensure_space(12.1)
+                self.ensure_space(style["bullet_leading"])
+                style = self.style()
                 self.canvas.setFillColorRGB(*BODY)
-                self.canvas.setFont(self.regular, 8.3)
+                self.canvas.setFont(self.regular, style["bullet_size"])
                 prefix = "- " if index == 0 else "  "
                 self.canvas.drawString(LEFT + 12, self.y, f"{prefix}{line}")
-                self.y -= 12.1
-        self.y -= 7
+                self.y -= style["bullet_leading"]
+        self.y -= style["role_after"]
 
     def save(self) -> None:
         self.canvas.save()
@@ -150,28 +222,28 @@ def build() -> None:
     c = writer.canvas
 
     c.setFillColorRGB(*NAVY)
-    c.setFont(bold, 15)
+    c.setFont(bold, 16)
     c.drawString(LEFT, writer.y, "Ozoemenam Endurance Nwaduhu, PMP®")
-    writer.y = 780
-    c.setFont(regular, 8)
+    writer.y = 782
+    c.setFont(regular, 8.4)
     c.drawString(
         LEFT,
         writer.y,
         "PMP | Project Planner & Project Controls | Primavera P6 & MS Project | Earned Value & Risk Management | Programme Delivery",
     )
-    writer.y = 769
+    writer.y = 769.5
     c.setFillColorRGB(*BODY)
-    c.setFont(regular, 7.6)
+    c.setFont(regular, 8.0)
     c.drawString(
         LEFT,
         writer.y,
         "Dublin, Ireland | ozoemenamnwaduhu@gmail.com | nwaduhuozoemenam.com | linkedin.com/in/ozoemenam-nwaduhu-2a541123a",
     )
-    writer.y = 754.5
+    writer.y = 754
     c.setStrokeColorRGB(*NAVY)
-    c.setLineWidth(1)
+    c.setLineWidth(1.1)
     c.line(LEFT, writer.y, RIGHT, writer.y)
-    writer.y = 736.5
+    writer.y = 734
 
     writer.heading("EXECUTIVE PROFILE")
     writer.paragraph(
@@ -243,7 +315,6 @@ def build() -> None:
             "I mentored 8+ product managers on planning, prioritisation and delivery reporting.",
         ],
     )
-    writer.new_page()
     writer.job(
         "Executive Product Manager & Quantitative Finance Analyst - Bostaneeastern",
         "May 2022 - Apr 2023 | Saudi Arabia (Remote)",
@@ -274,10 +345,18 @@ def build() -> None:
         "Foundations of Project Management - Google Certification",
         "Safe Pass & Manual Handling | Construction Site Compliance (Ireland)",
     ]:
-        lines = wrap_text(line, regular, 8.3, CONTENT_WIDTH)
-        writer.ensure_space(11.1 * len(lines) + 2)
-        writer.draw_wrapped(line, font=regular, size=8.3, color=BODY, leading=11.1)
-        writer.y -= 2
+        style = writer.style()
+        lines = wrap_text(line, regular, style["bullet_size"], CONTENT_WIDTH)
+        writer.keep_together(style["body_leading"] * len(lines) + style["cert_after"])
+        style = writer.style()
+        writer.draw_wrapped(
+            line,
+            font=regular,
+            size=style["bullet_size"],
+            color=BODY,
+            leading=style["body_leading"],
+        )
+        writer.y -= style["cert_after"]
 
     writer.heading("EDUCATION")
     for line in [
@@ -286,11 +365,24 @@ def build() -> None:
         "Bachelor of Applied Science (BASc), Artificial Intelligence - Johannes Kepler Universität Linz | Machine learning, data science, and AI-driven product and project delivery",
         "Higher National Diploma (HND), Accounting - Federal Polytechnic Oko, Anambra State | Grade: 3.20/4.00 | Cost-benefit analysis and decision-making",
     ]:
-        writer.draw_wrapped(line, font=regular, size=8.3, color=BODY, leading=11.1)
-        writer.y -= 3
+        style = writer.style()
+        lines = wrap_text(line, regular, style["bullet_size"], CONTENT_WIDTH)
+        writer.keep_together(style["body_leading"] * len(lines) + style["edu_after"])
+        style = writer.style()
+        writer.draw_wrapped(
+            line,
+            font=regular,
+            size=style["bullet_size"],
+            color=BODY,
+            leading=style["body_leading"],
+        )
+        writer.y -= style["edu_after"]
+
+    if writer.page_count != 2:
+        raise SystemExit(f"CV must stay on 2 pages, got {writer.page_count}.")
 
     writer.save()
-    print(f"Wrote {OUTPUT}")
+    print(f"Wrote {OUTPUT} ({writer.page_count} pages)")
 
 
 if __name__ == "__main__":
