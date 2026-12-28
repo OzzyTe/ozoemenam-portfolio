@@ -35,9 +35,10 @@ export function Profile() {
               <article className="card h-full p-7">
                 <h3 className="text-xl font-bold tracking-tight text-charcoal">Plan and control</h3>
                 <p className="mt-4 text-base leading-7 text-slate">
-                  I use Primavera P6 Professional for scheduling, baseline management, Critical
-                  Path Method, resource loading, and progress tracking. I also apply earned
-                  value and risk replan practice from Politecnico di Milano.
+                  I use Primavera P6 Professional and Microsoft Project for scheduling, baseline
+                  management, Critical Path Method, resource loading, and progress tracking. I
+                  report progress in Power BI and Excel, including S-curves and Earned Value. I
+                  also apply earned value and risk replan practice from Politecnico di Milano.
                 </p>
               </article>
             </Reveal>
@@ -45,8 +46,8 @@ export function Profile() {
               <article className="card h-full p-7">
                 <h3 className="text-xl font-bold tracking-tight text-charcoal">Cost and risk</h3>
                 <p className="mt-4 text-base leading-7 text-slate">
-                  I track cost and risk across the portfolio and report progress so variances are
-                  visible early.
+                  I track cost and risk across the portfolio. I use Power BI and Excel for
+                  S-curve and Earned Value reporting so variances are visible early.
                 </p>
               </article>
             </Reveal>

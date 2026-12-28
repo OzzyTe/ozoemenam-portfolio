@@ -29,9 +29,9 @@ export function Hero() {
             Project Planner & Project Controls · {profile.status}
           </p>
           <p className="hero-enter hero-enter-3 mt-5 max-w-xl text-base leading-7 text-slate sm:text-lg sm:leading-8">
-            I build Primavera P6 schedules and use Earned Value to keep schedule, cost, and risk
-            visible on construction, engineering, pharma, and data centre projects. I flag slips
-            early and put a practical recovery plan in front of the team.
+            I build Primavera P6 and Microsoft Project schedules and use Earned Value to keep
+            schedule, cost, and risk visible on construction, engineering, pharma, and data centre
+            projects. I flag slips early and put a practical recovery plan in front of the team.
           </p>
           <div className="hero-enter hero-enter-4 mt-7 flex flex-wrap gap-3">
             <a href={`mailto:${profile.email}`} className="btn btn-primary">

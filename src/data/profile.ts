@@ -2,7 +2,7 @@ export const profile = {
   name: 'Ozoemenam Endurance Nwaduhu, PMP®',
   shortName: 'Ozoemenam Nwaduhu',
   headline:
-    'PMP® | Project Planner & Project Controls | Primavera P6 | Earned Value & Risk Management | Programme Delivery',
+    'PMP® | Project Planner & Project Controls | Primavera P6 & MS Project | Earned Value & Risk Management | Programme Delivery',
   status: 'Dublin, Ireland',
   domain: 'nwaduhuozoemenam.com',
   email: 'ozoemenamnwaduhu@gmail.com',
@@ -29,11 +29,11 @@ export const certifications = [
       'I passed on the first attempt with Above Target overall and Above Target in all three domains (People, Process, Business Environment).',
   },
   {
-    title: 'Primavera P6 Professional',
+    title: 'Primavera P6 Professional and Microsoft Project',
     issuer: 'Project scheduling, baseline management, and Critical Path Method (CPM)',
     meta: 'Resource loading and progress tracking',
     detail:
-      'I use Primavera P6 Professional for scheduling, baselines, the critical path, resource loading, and progress tracking.',
+      'I use Primavera P6 Professional and Microsoft Project for scheduling, baselines, the critical path, resource loading, and progress tracking.',
   },
   {
     title: 'Control and Replan using Earned Value and Risk Management',
