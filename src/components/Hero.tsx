@@ -5,7 +5,7 @@ const cvName = 'Ozoemenam-Nwaduhu-PMP-CV.pdf'
 
 const lucas = testimonials[0]
 const lucasExcerpt =
-  'The frameworks he built, the discipline he instilled, and the quality of output he demanded are things we still reference today. He understood product, he understood people, and he understood how to move things forward when the pressure was on.'
+  'The frameworks he built, the discipline he instilled, and the quality of output he demanded are things we still reference today.'
 
 const highlightMetrics = [
   { value: '5+ Years', label: 'Leadership' },
@@ -29,10 +29,9 @@ export function Hero() {
             Project Planner & Project Controls · {profile.status}
           </p>
           <p className="hero-enter hero-enter-3 mt-5 max-w-xl text-base leading-7 text-slate sm:text-lg sm:leading-8">
-            I build and maintain Primavera P6 schedules and use Earned Value so schedule, cost, and
-            risk stay visible on construction, engineering, pharma, and data centre projects. I flag
-            variances early and put a practical recovery plan in front of the team before a slip
-            becomes a surprise.
+            I build Primavera P6 schedules and use Earned Value to keep schedule, cost, and risk
+            visible on construction, engineering, pharma, and data centre projects. I flag slips
+            early and put a practical recovery plan in front of the team.
           </p>
           <div className="hero-enter hero-enter-4 mt-7 flex flex-wrap gap-3">
             <a href={`mailto:${profile.email}`} className="btn btn-primary">
@@ -54,7 +53,7 @@ export function Hero() {
               PMP® Above Target · All 3 Domains
             </p>
             <blockquote className="mt-5">
-              <p className="text-lg leading-8 text-charcoal sm:text-[1.2rem] sm:leading-8">
+              <p className="text-base leading-7 text-charcoal sm:text-lg sm:leading-8">
                 “{lucasExcerpt}”
               </p>
               <footer className="mt-5">
@@ -62,12 +61,12 @@ export function Hero() {
                 <p className="mt-1 text-sm text-navy">{lucas.role}</p>
               </footer>
             </blockquote>
-            <dl className="mt-6 grid grid-cols-2 gap-3 border-t border-line pt-5 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4">
+            <dl className="mt-6 grid grid-cols-2 gap-3 border-t border-line pt-5">
               {highlightMetrics.map((metric) => (
                 <div key={metric.label} className="rounded-2xl bg-wash px-3 py-3">
                   <dt className="sr-only">{metric.label}</dt>
                   <dd>
-                    <p className="display text-xl text-navy sm:text-2xl">{metric.value}</p>
+                    <p className="display whitespace-nowrap text-2xl text-navy">{metric.value}</p>
                     <p className="mt-1 text-xs leading-5 text-slate">{metric.label}</p>
                   </dd>
                 </div>
