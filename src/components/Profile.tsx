@@ -1,6 +1,7 @@
 import { certifications, education, experience, keyProjects } from '../data/profile'
 import { BrandText } from './BrandText'
 import { Reveal } from './Reveal'
+import { Testimonials } from './Testimonials'
 
 export function Profile() {
   return (
@@ -12,6 +13,22 @@ export function Profile() {
             <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
               Planning and controls from kickoff to handover
             </h2>
+            <div className="mt-6 max-w-3xl space-y-4 text-lg leading-8 text-slate">
+              <p>
+                Before I moved into planning, I led cross-functional product and delivery teams,
+                managed budgets and roadmaps, and built reporting that leadership used to make
+                decisions. That background shapes how I plan today: I work closely with the people
+                doing the work, keep stakeholders aligned, and make sure the numbers behind every
+                update can be trusted.
+              </p>
+              <p>
+                <BrandText text="I also founded GlobalMoveHub, an education and relocation platform, where I plan and track client application timelines, budgets and deadlines across multiple countries." />
+              </p>
+              <p>
+                I focus on planning and project controls for construction, engineering, pharma and
+                data centre projects.
+              </p>
+            </div>
           </Reveal>
           <div className="mt-12 grid gap-5 lg:grid-cols-3">
             <Reveal className="h-full">
@@ -48,11 +65,12 @@ export function Profile() {
         </div>
       </section>
 
-      <section id="credentials" className="bg-wash">
+      <Testimonials />
+
+      <section id="credentials" className="bg-canvas">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
           <Reveal>
-            <p className="text-sm font-semibold tracking-wide text-navy">Credentials</p>
-            <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
+            <h2 className="display max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
               Certifications and memberships
             </h2>
           </Reveal>
@@ -71,12 +89,11 @@ export function Profile() {
         </div>
       </section>
 
-      <section id="experience" className="bg-canvas">
+      <section id="experience" className="bg-wash">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
           <Reveal>
-            <p className="text-sm font-semibold tracking-wide text-navy">Experience</p>
-            <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
-              Roles, in reverse chronological order
+            <h2 className="display max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
+              Work experience
             </h2>
           </Reveal>
           <div className="mt-12 space-y-5">
@@ -107,7 +124,7 @@ export function Profile() {
 
           <div className="mt-20">
             <Reveal>
-              <h3 className="display text-3xl text-charcoal sm:text-4xl">Key Projects Delivered</h3>
+              <h3 className="display text-3xl text-charcoal sm:text-4xl">Key projects</h3>
             </Reveal>
             <div className="mt-8 grid gap-5 lg:grid-cols-2">
               {keyProjects.map((project, index) => (

@@ -18,32 +18,38 @@ export function CookieBanner({
 
   return (
     <div
-      className="border-b border-line bg-wash"
+      className="pointer-events-none fixed inset-x-0 bottom-0 z-40 flex justify-center p-3 sm:justify-end sm:p-5"
       role="dialog"
       aria-labelledby="cookie-banner-title"
       aria-describedby="cookie-banner-copy"
     >
-      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-4 sm:flex-row sm:items-end sm:justify-between sm:gap-8 sm:py-5">
-        <div className="max-w-3xl">
-          <p id="cookie-banner-title" className="text-base font-semibold text-charcoal">
-            Cookies and privacy
-          </p>
-          <p id="cookie-banner-copy" className="mt-2 text-sm leading-6 text-slate">
-            I store your theme preference on this device. Google Analytics loads on every visit
-            with cookieless measurement until you choose Accept all.{' '}
-            <a href="/privacy" className="font-semibold text-navy underline underline-offset-2">
-              Cookie & Privacy
-            </a>
-            {choice
-              ? ` Current choice: ${choice === 'accepted' ? 'Accept all' : 'Reject non-essential'}.`
-              : ''}
-          </p>
-        </div>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3">
-          <button type="button" className="btn btn-secondary w-full sm:min-w-44" onClick={() => choose('rejected')}>
+      <div className="card-raised pointer-events-auto w-full max-w-md p-3.5 sm:p-4">
+        <p id="cookie-banner-title" className="text-sm font-semibold text-charcoal">
+          Cookies and privacy
+        </p>
+        <p id="cookie-banner-copy" className="mt-1.5 text-xs leading-5 text-slate sm:text-sm sm:leading-6">
+          I store your theme preference on this device. Google Analytics loads on every visit
+          with cookieless measurement until you choose Accept all.{' '}
+          <a href="/privacy" className="font-semibold text-navy underline underline-offset-2">
+            Cookie & Privacy
+          </a>
+          {choice
+            ? ` Current choice: ${choice === 'accepted' ? 'Accept all' : 'Reject non-essential'}.`
+            : ''}
+        </p>
+        <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+          <button
+            type="button"
+            className="btn btn-secondary min-h-10 w-full px-3 text-sm sm:min-h-11"
+            onClick={() => choose('rejected')}
+          >
             Reject non-essential
           </button>
-          <button type="button" className="btn btn-primary w-full sm:min-w-44" onClick={() => choose('accepted')}>
+          <button
+            type="button"
+            className="btn btn-primary min-h-10 w-full px-3 text-sm sm:min-h-11"
+            onClick={() => choose('accepted')}
+          >
             Accept all
           </button>
         </div>

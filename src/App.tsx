@@ -4,6 +4,7 @@ import { CookieBanner } from './components/CookieBanner'
 import { EvmCalculator } from './components/EvmCalculator'
 import { GanttSimulator } from './components/GanttSimulator'
 import { Hero } from './components/Hero'
+import { HowIWork } from './components/HowIWork'
 import { Nav } from './components/Nav'
 import { NotFound } from './components/NotFound'
 import { Privacy } from './components/Privacy'
@@ -46,7 +47,6 @@ export default function App() {
 
   function openCookieSettings() {
     setBannerOpen(true)
-    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
   return (
@@ -77,13 +77,13 @@ export default function App() {
       ) : (
         <main>
           <Hero />
+          <HowIWork />
           <Profile />
-          <section id="controls" className="bg-wash">
+          <section id="controls" className="bg-canvas">
             <div className="mx-auto max-w-6xl space-y-8 px-5 py-20 sm:py-28">
               <Reveal>
-                <p className="text-sm font-semibold tracking-wide text-navy">Controls lab</p>
-                <h2 className="display mt-4 max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
-                  Working project controls tools
+                <h2 className="display max-w-3xl text-4xl text-charcoal sm:text-5xl lg:text-6xl">
+                  Project controls tools
                 </h2>
                 <p className="mt-5 max-w-2xl text-lg leading-8 text-slate">
                   Three live models: a critical-path schedule, an earned value cost-control

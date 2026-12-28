@@ -195,7 +195,7 @@ export const keyProjects = [
 ] as const
 
 export const programmeCaseStudy = {
-  title: 'End-to-End Programme Delivery and Stakeholder Coordination',
+  title: 'Programme delivery and stakeholder coordination',
   org: 'Global Relocation Guide · SynCore EDU LLC',
   sections: [
     {
@@ -203,11 +203,11 @@ export const programmeCaseStudy = {
       body: 'Since December 2024, I have run Global Relocation Guide as Founder & CEO. It is an education and visa consultancy, and I also run the @GlobalMoveHub global mobility platform. From October 2021 to March 2022 I was Product Manager and Data Analytics Strategy Lead at SynCore EDU LLC in the United States.',
     },
     {
-      heading: 'Scope & Schedule Governance',
+      heading: 'Schedule and scope',
       body: 'At Global Relocation Guide, I manage client application timelines end to end, plan budgets, and track milestones. At SynCore EDU LLC, I built and coached a team of 8+ product managers and put data analysis and product optimisation tools into daily delivery workflows.',
     },
     {
-      heading: 'Risk & Stakeholder Management',
+      heading: 'Risk and stakeholders',
       body: 'At Global Relocation Guide, I coordinate stakeholders across borders while I track milestones and plan budgets. At SynCore EDU LLC, I coached the product management team and kept a consistent standard of delivery.',
     },
     {
@@ -226,7 +226,7 @@ export const programmeCaseStudy = {
 export const caseStudies = [
   {
     id: 'zion',
-    title: 'Delivering 45% Revenue Uplift at Zion Global Limited',
+    title: 'Delivering 45% revenue uplift at Zion Global Limited',
     org: 'Zion Global Limited · Product Manager & Financial Data Analyst',
     summary:
       'I led the planning and delivery of product releases for a financial services business, including a multi-release AI/ML roadmap that delivered a 45% revenue uplift within six months.',
@@ -244,7 +244,7 @@ export const caseStudies = [
   },
   {
     id: 'bostan',
-    title: 'Unlocking $10M in Revenue at Bostaneeastern',
+    title: 'Unlocking $10M in revenue at Bostaneeastern',
     org: 'Bostaneeastern · Executive Product Manager & Quantitative Finance Analyst',
     summary:
       'I planned and controlled a $50M+ product portfolio, coordinated vendor and partner work that unlocked $10M in new revenue lines, raised core product NPS from +32 to +65, and improved execution speed by 40%.',
