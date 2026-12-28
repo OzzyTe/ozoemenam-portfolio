@@ -18,17 +18,17 @@ export function Hero() {
   return (
     <section id="top">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 pt-10 pb-12 sm:pt-12 sm:pb-16 lg:grid-cols-[minmax(0,1.12fr)_minmax(20rem,0.88fr)] lg:gap-12 lg:pt-14 lg:pb-16">
-        <div>
+        <div className="min-w-0 w-full">
           <p className="hero-enter text-sm font-semibold text-navy">
             PMP® Certified · First attempt · Above Target
           </p>
-          <h1 className="hero-enter hero-enter-2 display mt-4 max-w-xl text-[2.35rem] text-charcoal sm:text-5xl lg:text-[3.35rem]">
+          <h1 className="hero-enter hero-enter-2 display mt-4 w-full text-[2.35rem] text-charcoal sm:text-5xl lg:max-w-xl lg:text-[3.35rem]">
             {profile.name}
           </h1>
-          <p className="hero-enter hero-enter-3 mt-4 text-base font-semibold text-charcoal sm:text-lg">
+          <p className="hero-enter hero-enter-3 mt-4 w-full text-base font-semibold text-charcoal sm:text-lg">
             Project Planner & Project Controls · {profile.status}
           </p>
-          <p className="hero-enter hero-enter-3 mt-5 max-w-xl text-base leading-7 text-slate sm:text-lg sm:leading-8">
+          <p className="hero-enter hero-enter-3 mt-5 w-full text-base leading-7 text-slate sm:text-lg sm:leading-8 lg:max-w-xl">
             I build Primavera P6 and Microsoft Project schedules and use Earned Value to keep
             schedule, cost, and risk visible on construction, engineering, pharma, and data centre
             projects. I flag slips early and put a practical recovery plan in front of the team.
