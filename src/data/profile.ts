@@ -20,6 +20,15 @@ export const metrics = [
   { value: '45%', label: 'Revenue Uplift', detail: 'Delivered within 6 months' },
 ] as const
 
+export const pmpCredential = {
+  title: 'Project Management Professional (PMP)®',
+  issuerLine: 'Issued by Project Management Institute, December 2026',
+  verifyUrl: 'https://www.credly.com/badges/0c902017-38d0-4602-95bc-b02b12753c52',
+  badgeSrc: '/pmp-credly-badge.png',
+  badgeAlt:
+    'Project Management Professional (PMP)® badge issued by Project Management Institute to Ozoemenam Nwaduhu, PMP®',
+} as const
+
 export const certifications = [
   {
     title: 'Project Management Professional (PMP)®',

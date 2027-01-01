@@ -1,4 +1,5 @@
 import { metrics, profile, testimonials } from '../data/profile'
+import { PmpCredential } from './PmpCredential'
 
 const cvHref = '/Ozoemenam-Nwaduhu-PMP-CV.pdf'
 const cvName = 'Ozoemenam-Nwaduhu-PMP-CV.pdf'
@@ -75,6 +76,7 @@ export function Hero() {
           </article>
         </aside>
       </div>
+      <PmpCredential />
     </section>
   )
 }
