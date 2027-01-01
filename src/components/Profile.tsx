@@ -1,5 +1,6 @@
-import { certifications, education, experience, keyProjects } from '../data/profile'
+import { certifications, education, experience, keyProjects, pmpCredential } from '../data/profile'
 import { BrandText } from './BrandText'
+import { PmpBadgeImage, PmpVerifyLink } from './PmpCredential'
 import { Reveal } from './Reveal'
 import { Testimonials } from './Testimonials'
 
@@ -76,16 +77,25 @@ export function Profile() {
             </h2>
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-2">
-            {certifications.map((item, index) => (
-              <Reveal key={item.title} className="h-full" delay={(index % 2) * 40}>
-                <article className="card h-full p-7">
-                  <h3 className="text-xl font-bold tracking-tight text-charcoal">{item.title}</h3>
-                  <p className="mt-2 text-base font-medium text-navy">{item.issuer}</p>
-                  <p className="mt-3 text-sm leading-6 text-slate">{item.meta}</p>
-                  <p className="mt-4 text-base leading-7 text-slate">{item.detail}</p>
-                </article>
-              </Reveal>
-            ))}
+            {certifications.map((item, index) => {
+              const isPmp = item.title === pmpCredential.title
+              return (
+                <Reveal key={item.title} className="h-full" delay={(index % 2) * 40}>
+                  <article className="card h-full p-7">
+                    {isPmp ? (
+                      <div className="mb-5">
+                        <PmpBadgeImage className="h-24 w-24" />
+                      </div>
+                    ) : null}
+                    <h3 className="text-xl font-bold tracking-tight text-charcoal">{item.title}</h3>
+                    <p className="mt-2 text-base font-medium text-navy">{item.issuer}</p>
+                    <p className="mt-3 text-sm leading-6 text-slate">{item.meta}</p>
+                    <p className="mt-4 text-base leading-7 text-slate">{item.detail}</p>
+                    {isPmp ? <PmpVerifyLink className="mt-5" /> : null}
+                  </article>
+                </Reveal>
+              )
+            })}
           </div>
         </div>
       </section>
